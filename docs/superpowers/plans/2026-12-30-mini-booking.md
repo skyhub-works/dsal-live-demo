@@ -2,6 +2,7 @@
 change: mini-booking
 design-doc: docs/openspec/changes/mini-booking/design.md
 base-ref: 4b825dc642cb6eb9a060e54bf8d69288fbee4904
+archived-with: 2026-12-30-mini-booking
 ---
 <!-- comet-task-authority: docs/openspec/changes/mini-booking/tasks.md -->
 

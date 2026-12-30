@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}{{ s.title }}・澳門公共服務預約{% endblock %}
+{% block content %}
+<section class="wrap detail">
+  <a class="back" href="/">← 返回服務列表</a>
+  <!-- 整圖 letterbox：不裁切，背景填充 -->
+  <div class="letterbox"><img src="/static/{{ s.img }}" alt="{{ s.title }}"></div>
+  <div class="d-head">
+    <span class="badge-cat inline">{{ s.cat }}</span>
+    <h1>{{ s.title }}</h1>
+    <p class="org">{{ s.org }}</p>
+  </div>
+  <div class="d-grid">
+    <div class="d-main">
+      <h2>活動介紹</h2>
+      {% for p in s.desc %}<p>{{ p }}</p>{% endfor %}
+      <h2>議程時間線</h2>
+      <ol class="timeline">
+        {% for item in s.agenda %}
+        <li><span class="t">{{ item.split(' ', 1)[0] }}</span><span class="x">{{ item.split(' ', 1)[1] if ' ' in item else item }}</span></li>
+        {% endfor %}
+      </ol>
+    </div>
+    <aside class="d-side">
+      <dl>
+        <div><dt>機構</dt><dd>{{ s.org }}</dd></div>
+        <div><dt>聯絡</dt><dd>{{ s.contact }}</dd></div>
+        <div><dt>費用</dt><dd>{{ s.fee }}</dd></div>
+        <div><dt>日期</dt><dd>{{ s.date }}</dd></div>
+        <div><dt>截止</dt><dd>{{ s.deadline }}</dd></div>
+        <div><dt>名額</dt><dd id="dCap">{{ s.reg }} / {{ s.cap }}（剩餘 {{ s.cap - s.reg }}）</dd></div>
+      </dl>
+      <button class="btn-amber wide book-btn" data-id="{{ s.id }}">立即預約</button>
+    </aside>
+  </div>
+  {% if recs %}
+  <h2 class="rec-title">同類型推薦</h2>
+  <div class="grid recs">
+    {% for r in recs %}
+    <article class="card in">
+      <div class="ph"><img src="/static/{{ r.img }}" alt="{{ r.title }}"><span class="badge-cat">{{ r.cat }}</span></div>
+      <div class="card-b">
+        <h3>{{ r.title }}</h3>
+        <p class="org">{{ r.org }}</p>
+        <div class="card-f"><span class="fee">{{ r.fee }}</span><a class="detail-link" href="/services/{{ r.id }}">詳情</a></div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

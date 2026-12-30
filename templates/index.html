@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="hero">
+  <div class="bg"></div>
+  <div class="veil"></div>
+  <div class="grain"></div>
+  <div class="hero-in">
+    <div class="kicker">Macau Public Service Booking</div>
+    <h1>預約公共服務，<br>一步到位。</h1>
+    <p class="hero-sub">就業配對、職業培訓、文康體育與社區活動——搜索、篩選、即時預約，名額與截止一目了然。</p>
+    <div class="searchbar">
+      <input id="q" type="search" placeholder="搜索服務名稱、機構或關鍵字…">
+      <button id="qBtn">搜索</button>
+    </div>
+    <div class="hero-stats">
+      <span class="stat"><b id="stTotal">6</b> 項服務</span>
+      <span class="stat"><b>4</b> 個服務機構</span>
+      <span class="stat">即時名額更新</span>
+    </div>
+  </div>
+</header>
+
+<section class="wrap" id="list">
+  <div class="filters">
+    <div class="pills" id="pills"></div>
+    <select id="sort" class="sortsel" aria-label="排序">
+      <option value="date">按日期排序</option>
+      <option value="remaining">按剩餘名額</option>
+      <option value="name">按名稱</option>
+    </select>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden>
+    <h3>沒有符合條件的服務</h3>
+    <p>試試調整關鍵字或類型篩選，或返回「全部」查看所有服務。</p>
+  </div>
+</section>
+{% endblock %}

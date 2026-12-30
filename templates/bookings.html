@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}我的預約・澳門公共服務預約{% endblock %}
+{% block content %}
+<section class="wrap bk-page">
+  <h1>我的預約</h1>
+  <p class="page-sub">預約記錄保存於本瀏覽器（localStorage），名額以伺服器為準。</p>
+  <div id="bkList" class="bk-list"></div>
+  <div class="empty" id="bkEmpty" hidden>
+    <h3>暫無預約記錄</h3>
+    <p>到<a href="/">服務列表</a>挑選感興趣的服務，即時預約。</p>
+  </div>
+</section>
+{% endblock %}

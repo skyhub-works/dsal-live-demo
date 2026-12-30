@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}關於・澳門公共服務預約{% endblock %}
+{% block content %}
+<section class="wrap about">
+  <h1>關於平台</h1>
+  <p>澳門公共服務預約助手匯聚本地公共服務、職業培訓與文康體育活動資訊，幫助市民快速發現並預約感興趣的服務。</p>
+  <p>本平台為教學演示項目：數據已脫敏，預約與名額規則由伺服器端真實執行（滿額拒絕、截止拒絕、取消回退、undo 復原）。</p>
+  <h2>技術說明</h2>
+  <p>Flask + SQLite + Jinja + 原生 JS，無重依賴。服務列表支持即時搜索、類型篩選與排序；詳情整圖展示與議程時間線；我的預約以 localStorage 持久化。</p>
+  <h2>聯絡</h2>
+  <p>service@example.mo（演示）</p>
+</section>
+{% endblock %}

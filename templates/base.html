@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}澳門公共服務預約{% endblock %}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="{{ page }}">
+<nav>
+  <div class="wrap nav-in">
+    <a class="logo" href="/"><span class="logo-mark">澳</span>澳門公共服務預約</a>
+    <div class="nav-links" id="navLinks">
+      <a href="/" class="{{ 'on' if page == 'list' }}">服務列表</a>
+      <a href="/bookings" class="{{ 'on' if page == 'bookings' }}">我的預約</a>
+      <a href="/about" class="{{ 'on' if page == 'about' }}">關於</a>
+    </div>
+    <button class="nav-burger" id="navBurger" aria-label="打開菜單" aria-expanded="false"><span></span><span></span><span></span></button>
+    <button class="nav-cta" id="navCta">立即預約</button>
+  </div>
+</nav>
+
+{% block content %}{% endblock %}
+
+<footer>
+  <div class="wrap foot-in">
+    <div><h5>關於平台</h5><p>澳門公共服務預約助手匯聚本地公共服務、職業培訓與文康體育活動資訊，幫助市民快速發現並預約感興趣的服務。本頁為教學演示（脫敏數據）。</p></div>
+    <div><h5>快速連結</h5><a href="/">服務列表</a><a href="/bookings">我的預約</a><a href="/about">關於</a></div>
+    <div><h5>聯絡</h5><p>service@example.mo（演示）</p><p>© 2026 澳門公共服務預約</p></div>
+  </div>
+</footer>
+
+<!-- 預約彈窗（過渡動效見 style.css） -->
+<div class="scrim" id="scrim" aria-hidden="true"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" aria-hidden="true">
+  <div class="modal-in">
+    <button class="mclose" id="mClose" aria-label="關閉">×</button>
+    <h3 id="mTitle">預約服務</h3>
+    <p class="m-sub" id="mSub"></p>
+    <form id="bkForm" novalidate>
+      <label>姓名<input id="fName" maxlength="40" placeholder="你的姓名" autocomplete="name"></label>
+      <label>聯絡<input id="fContact" placeholder="郵箱或電話" autocomplete="email"></label>
+      <p class="ferr" id="fErr" hidden></p>
+      <button class="btn-amber" type="submit">確認預約</button>
+    </form>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="/static/js/main.js"></script>
+</body>
+</html>

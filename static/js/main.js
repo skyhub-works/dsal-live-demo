@@ -8,6 +8,7 @@ const state = { q: "", cat: "全部", sort: "date" };
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const remaining = (s) => s.cap - s.reg;
+const BADGE = { full: ["已滿", "full"], almost_full: ["即將滿額", "almost"], open: ["報名中", "open"] };
 
 async function loadServices() {
   const r = await fetch("/api/services");
@@ -53,7 +54,7 @@ function filtered() {
 function cardHTML(s) {
   const pct = Math.round((s.reg / s.cap) * 100);
   return `<article class="card">
-    <div class="ph"><img src="/static/${esc(s.img)}" alt="${esc(s.title)}"><span class="badge-cat">${esc(s.cat)}</span></div>
+    <div class="ph"><img src="/static/${esc(s.img)}" alt="${esc(s.title)}"><span class="badge-cat">${esc(s.cat)}</span><span class="badge-state ${BADGE[s.badge][1]}">${BADGE[s.badge][0]}</span></div>
     <div class="card-b">
       <h3>${esc(s.title)}</h3>
       <p class="org">${esc(s.org)}</p>

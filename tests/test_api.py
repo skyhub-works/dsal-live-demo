@@ -74,6 +74,22 @@ def test_booking_bad_payload(client, fixed_date):
         "service_id": True, "name": "陳大文", "contact": "chan@example.mo"}).status_code == 404
 
 
+def test_list_badge_display(client):
+    """展示斷言：badge 三檔閾值 + 剩餘=cap−reg（list-card-badge delta spec）"""
+    from booking.routes import badge_for
+    rows = client.get("/api/services").get_json()
+    expect = {1: "open", 2: "almost_full", 3: "full",
+              4: "almost_full", 5: "open", 6: "almost_full"}
+    for r in rows:
+        assert r["badge"] == expect[r["id"]]
+        assert r["cap"] - r["reg"] >= 0
+    # 閾值邊界：>=0.8 即將滿額；>=cap 已滿
+    assert badge_for(80, 100) == "almost_full"
+    assert badge_for(79, 100) == "open"
+    assert badge_for(100, 100) == "full"
+    assert badge_for(0, 0) == "full"
+
+
 def test_booking_state_guards(client, fixed_date):
     """booking 404、重複 cancel 409、active restore 409"""
     assert client.get("/api/bookings/999").status_code == 404

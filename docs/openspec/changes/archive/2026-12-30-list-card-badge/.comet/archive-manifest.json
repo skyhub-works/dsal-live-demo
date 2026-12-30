@@ -1,0 +1,37 @@
+{
+  "schema": "comet.classic.archive-manifest.v2",
+  "execution": {
+    "workflow": {
+      "id": "comet-classic-tweak",
+      "version": "2",
+      "hash": "518d3e8e12eb39899775cb7d2ddcc7ddeba10cb1f1d43cff7b03f2ca61a70c65"
+    },
+    "runId": "list-card-badge",
+    "actionId": "list-card-badge:9",
+    "attempt": 1,
+    "inputHash": "1446171d333f9b13e5c3272097afc76707769724f17a760d379184203ab4cab6",
+    "claimToken": "portable-deae16ab8f3d25cf907f4810846826fa96babc01eec482ca83ead447195c18da"
+  },
+  "activeRef": "docs/openspec/changes/list-card-badge",
+  "archiveRef": "docs/openspec/changes/archive/2026-12-30-list-card-badge",
+  "stateRef": "docs/openspec/changes/archive/2026-12-30-list-card-badge/comet-state.yaml",
+  "paths": [
+    "docs/openspec/changes/archive/2026-12-30-list-card-badge/.comet/archive-requirements.json",
+    "docs/openspec/changes/archive/2026-12-30-list-card-badge/.openspec.yaml",
+    "docs/openspec/changes/archive/2026-12-30-list-card-badge/design.md",
+    "docs/openspec/changes/archive/2026-12-30-list-card-badge/proposal.md",
+    "docs/openspec/changes/archive/2026-12-30-list-card-badge/specs/service-catalog/spec.md",
+    "docs/openspec/changes/archive/2026-12-30-list-card-badge/tasks.md",
+    "docs/openspec/changes/archive/2026-12-30-list-card-badge/walkthrough.html",
+    "docs/openspec/specs/service-catalog/spec.md"
+  ],
+  "sourcePaths": [
+    "docs/openspec/changes/list-card-badge/.comet/archive-requirements.json",
+    "docs/openspec/changes/list-card-badge/.openspec.yaml",
+    "docs/openspec/changes/list-card-badge/design.md",
+    "docs/openspec/changes/list-card-badge/proposal.md",
+    "docs/openspec/changes/list-card-badge/specs/service-catalog/spec.md",
+    "docs/openspec/changes/list-card-badge/tasks.md",
+    "docs/openspec/changes/list-card-badge/walkthrough.html"
+  ]
+}

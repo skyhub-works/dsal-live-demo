@@ -2,6 +2,8 @@
 comet_change: mini-booking
 role: technical-design
 canonical_spec: openspec
+archived-with: 2026-12-30-mini-booking
+status: final
 ---
 
 # Design

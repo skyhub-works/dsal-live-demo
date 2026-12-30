@@ -1,0 +1,46 @@
+{
+  "schema": "comet.classic.archive-manifest.v2",
+  "execution": {
+    "workflow": {
+      "id": "comet-classic-full",
+      "version": "2",
+      "hash": "7ce8fdaf0677ac46e6ccb70901eeb1f45a032d4eac90d4af3ffd9a5d906f5bbe"
+    },
+    "runId": "mini-booking",
+    "actionId": "mini-booking:19",
+    "attempt": 1,
+    "inputHash": "5125e4ea2c4ac550a2be600b6883733f854bb51f9a195889240245fd609498ca",
+    "claimToken": "portable-e96c0a9026dbb9fe01c604e4ab4158d9397d92a6ad5869916d3ee133aff5b579"
+  },
+  "activeRef": "docs/openspec/changes/mini-booking",
+  "archiveRef": "docs/openspec/changes/archive/2026-12-30-mini-booking",
+  "stateRef": "docs/openspec/changes/archive/2026-12-30-mini-booking/comet-state.yaml",
+  "paths": [
+    "docs/openspec/changes/archive/2026-12-30-mini-booking/.comet/archive-requirements.json",
+    "docs/openspec/changes/archive/2026-12-30-mini-booking/.comet/handoff/brainstorm-summary.md",
+    "docs/openspec/changes/archive/2026-12-30-mini-booking/.openspec.yaml",
+    "docs/openspec/changes/archive/2026-12-30-mini-booking/design.md",
+    "docs/openspec/changes/archive/2026-12-30-mini-booking/proposal.md",
+    "docs/openspec/changes/archive/2026-12-30-mini-booking/specs/booking-management/spec.md",
+    "docs/openspec/changes/archive/2026-12-30-mini-booking/specs/service-catalog/spec.md",
+    "docs/openspec/changes/archive/2026-12-30-mini-booking/specs/site-presentation/spec.md",
+    "docs/openspec/changes/archive/2026-12-30-mini-booking/tasks.md",
+    "docs/openspec/changes/archive/2026-12-30-mini-booking/walkthrough.html",
+    "docs/openspec/specs/booking-management/spec.md",
+    "docs/openspec/specs/service-catalog/spec.md",
+    "docs/openspec/specs/site-presentation/spec.md",
+    "docs/superpowers/plans/2026-12-30-mini-booking.md"
+  ],
+  "sourcePaths": [
+    "docs/openspec/changes/mini-booking/.comet/archive-requirements.json",
+    "docs/openspec/changes/mini-booking/.comet/handoff/brainstorm-summary.md",
+    "docs/openspec/changes/mini-booking/.openspec.yaml",
+    "docs/openspec/changes/mini-booking/design.md",
+    "docs/openspec/changes/mini-booking/proposal.md",
+    "docs/openspec/changes/mini-booking/specs/booking-management/spec.md",
+    "docs/openspec/changes/mini-booking/specs/service-catalog/spec.md",
+    "docs/openspec/changes/mini-booking/specs/site-presentation/spec.md",
+    "docs/openspec/changes/mini-booking/tasks.md",
+    "docs/openspec/changes/mini-booking/walkthrough.html"
+  ]
+}

@@ -1,0 +1,2213 @@
+# comet-execution: managed-run
+change_id: b3b2498d-eb49-4071-b0c8-e8a1f46b08fb
+workflow: full
+language: zh-CN
+phase: archive
+context_compression: off
+build_mode: autonomous
+build_pause: null
+subagent_dispatch: null
+tdd_mode: tdd
+review_mode: standard
+isolation: current
+verify_mode: null
+auto_transition: true
+base_ref: null
+design_doc: docs/openspec/changes/archive/2026-12-30-mini-booking/design.md
+plan: docs/superpowers/plans/2026-12-30-mini-booking.md
+verify_result: pass
+verify_failures: 0
+verification_report: docs/superpowers/reports/2026-12-30-mini-booking-verify.md
+branch_status: pending
+created_at: 2026-12-30
+verified_at: 2026-12-30
+archive_confirmation: confirmed
+archived: true
+bound_branch: feature/mini-booking
+run_checkpoint:
+  schema: comet.workflow-run-checkpoint.v2
+  hash: 2c466d30d05585b65c90a50ac10adaaf2e66bdaed9002327c5574f99e9fd2940
+  run:
+    protocolVersion: 1
+    schemaVersion: 1
+    runId: mini-booking
+    revision: 1
+    workflow:
+      id: comet-classic-full
+      version: "2"
+      hash: 7ce8fdaf0677ac46e6ccb70901eeb1f45a032d4eac90d4af3ffd9a5d906f5bbe
+    definitionHashes:
+      '["comet-classic-full","2"]': 7ce8fdaf0677ac46e6ccb70901eeb1f45a032d4eac90d4af3ffd9a5d906f5bbe
+    initialStateHash: e76996a466a692be1c904417a9756fc13cd0df45661bfa017437b61b9102e0de
+    input:
+      change: mini-booking
+      changeDir: docs/openspec/changes/mini-booking
+      workspaceBaseline:
+        ref: 4847d839-6d1e-4666-b062-318433673257
+    state:
+      archiveConfirmation: confirmed
+      archived: true
+      autoTransition: true
+      baseRef: null
+      boundBranch: feature/mini-booking
+      branchStatus: pending
+      buildMode: autonomous
+      buildPause: null
+      checkEpoch: 6
+      classicMigration: null
+      classicProfile: null
+      contextCompression: off
+      createdAt: 2026-12-30
+      designDoc: docs/openspec/changes/archive/2026-12-30-mini-booking/design.md
+      directOverride: false
+      handoffContext: docs/openspec/changes/archive/2026-12-30-mini-booking/proposal.md
+      handoffHash: ae3e74ba29f0e40a72456023927d4fae8e187e7a8f7c9e5330bb94e2ec1b13f8
+      isolation: current
+      language: zh-CN
+      phase: archive
+      plan: docs/superpowers/plans/2026-12-30-mini-booking.md
+      reviewMode: standard
+      subagentDispatch: null
+      tddMode: tdd
+      verificationReport: docs/superpowers/reports/2026-12-30-mini-booking-verify.md
+      verifiedAt: 2026-12-30
+      verifyFailures: 0
+      verifyMode: null
+      verifyResult: pass
+      workflow: full
+    status: running
+    sequence: 20
+    actions:
+      - attempt: 1
+        claim:
+          executorId: comet-classic-guard
+          token: portable-12ee51cf2d57f6422ac5d95168e962f013e422efcdb1c9c5c1e02319c6cde3c9
+        executionOrigin:
+          workflow:
+            hash: 7ce8fdaf0677ac46e6ccb70901eeb1f45a032d4eac90d4af3ffd9a5d906f5bbe
+            id: comet-classic-full
+            version: "2"
+        id: mini-booking:1
+        input:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs: {}
+        inputHash: a674bd47163aa035892412b090593372b804824ede1c4ba47c62d8ed6c1f671c
+        outcome:
+          actionId: mini-booking:1
+          attempt: 1
+          claimToken: portable-12ee51cf2d57f6422ac5d95168e962f013e422efcdb1c9c5c1e02319c6cde3c9
+          inputHash: a674bd47163aa035892412b090593372b804824ede1c4ba47c62d8ed6c1f671c
+          outcomeId: a60c7fe6-6e18-4309-a048-0dadb704ee1b
+          output:
+            event: open-complete
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: d80ee3a319db83085b13b0df59d07691b201b77e848b2fddee61a6c6002a1521
+            outcomeId: a60c7fe6-6e18-4309-a048-0dadb704ee1b
+        reconciliations: []
+        ref: comet-open
+        requiredCapabilities: []
+        retry: manual
+        runId: mini-booking
+        status: succeeded
+        stepId: full.open
+        type: invoke_skill
+      - attempt: 1
+        claim:
+          executorId: comet-classic-open-revalidate
+          token: portable-07bab5fd2887a79bffdbc01301e0628280876a6c3155621284df37489886472e
+        executionOrigin:
+          workflow:
+            hash: 7ce8fdaf0677ac46e6ccb70901eeb1f45a032d4eac90d4af3ffd9a5d906f5bbe
+            id: comet-classic-full
+            version: "2"
+        id: mini-booking:4
+        input:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs: {}
+        inputHash: 0544308ffbbcaf43028c7b44a3b4ba5f83621d336cd9d71f33f5a090044e8567
+        outcome:
+          actionId: mini-booking:4
+          attempt: 1
+          claimToken: portable-07bab5fd2887a79bffdbc01301e0628280876a6c3155621284df37489886472e
+          inputHash: 0544308ffbbcaf43028c7b44a3b4ba5f83621d336cd9d71f33f5a090044e8567
+          outcomeId: mini-booking:4:1:executor-result
+          output:
+            contentHash: 0544308ffbbcaf43028c7b44a3b4ba5f83621d336cd9d71f33f5a090044e8567
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: 6ca7e79fb8f625c3d2290af79a06452c911c8016daaeed370509f8845ea437e3
+            outcomeId: mini-booking:4:1:executor-result
+        reconciliations: []
+        ref: classic-open-revalidate
+        requiredCapabilities: []
+        retry: manual
+        runId: mini-booking
+        status: succeeded
+        stepId: full.open.revalidate
+        type: call_tool
+      - attempt: 1
+        claim:
+          executorId: comet-classic-state
+          token: portable-fe085d501ccdcc0b6718426073ba307054a7c7207861ab2423d2cfa7544d7e51
+        executionOrigin:
+          workflow:
+            hash: 7ce8fdaf0677ac46e6ccb70901eeb1f45a032d4eac90d4af3ffd9a5d906f5bbe
+            id: comet-classic-full
+            version: "2"
+        id: mini-booking:5
+        input:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs: {}
+        inputHash: ae3e74ba29f0e40a72456023927d4fae8e187e7a8f7c9e5330bb94e2ec1b13f8
+        outcome:
+          actionId: mini-booking:5
+          attempt: 1
+          claimToken: portable-fe085d501ccdcc0b6718426073ba307054a7c7207861ab2423d2cfa7544d7e51
+          inputHash: ae3e74ba29f0e40a72456023927d4fae8e187e7a8f7c9e5330bb94e2ec1b13f8
+          outcomeId: 78bdb7c2-93d0-4a24-bfb9-b8450b478b90
+          output:
+            handoffContext: docs/openspec/changes/mini-booking/proposal.md
+            handoffHash: ae3e74ba29f0e40a72456023927d4fae8e187e7a8f7c9e5330bb94e2ec1b13f8
+            proposal: 方案A:Jinja多页(列表/详情/我的预约/关于)+原生JS客户端即时搜索筛选排序;booking/包+app.py:5001;条件UPDATE原子名额+1/-1;current_date()可monkeypatch;undo按spec字面仅校验cancelled后+1(单浏览器假设);localStorage
+              mbBookings;user_version=2自动重建;pytest开发依赖。取舍:弃纯SPA(需Jinja)弃服务端筛选(6条)。风险:跨浏览器漂移/字体离线/并发写→单进程+原子UPDATE+回退栈。SpecPatch:无。
+            requirementsEvidence:
+              ref: docs/openspec/changes/mini-booking
+            sourceEvidence:
+              ref: docs/openspec/changes/mini-booking
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: 5febb145f4a315c1854109615a025cd291fa739feeee78b5da0f186195b0f25d
+            outcomeId: 78bdb7c2-93d0-4a24-bfb9-b8450b478b90
+        reconciliations: []
+        ref: comet-design
+        requiredCapabilities: []
+        retry: manual
+        runId: mini-booking
+        status: succeeded
+        stepId: full.design.handoff
+        type: invoke_skill
+      - attempt: 1
+        claim:
+          executorId: comet-classic-state
+          token: portable-c7f2844efa9990abe4798fa53bfec48f195762147ac75e86479f3e8531495505
+        executionOrigin:
+          workflow:
+            hash: 7ce8fdaf0677ac46e6ccb70901eeb1f45a032d4eac90d4af3ffd9a5d906f5bbe
+            id: comet-classic-full
+            version: "2"
+        id: mini-booking:7
+        input:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs: {}
+        inputHash: ae085df5e5e94aae7ea019faf161a9defac1951524b9433a924d4ee7763e2392
+        outcome:
+          actionId: mini-booking:7
+          attempt: 1
+          claimToken: portable-c7f2844efa9990abe4798fa53bfec48f195762147ac75e86479f3e8531495505
+          inputHash: ae085df5e5e94aae7ea019faf161a9defac1951524b9433a924d4ee7763e2392
+          outcomeId: 2d4e26be-5513-4709-9564-5b3eb8bc8ce7
+          output:
+            designDoc: docs/openspec/changes/mini-booking/design.md
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: ceb3aee87836d1d4e9ebb26a7e59247655202921209eb91d1e28836cebbad2c4
+            outcomeId: 2d4e26be-5513-4709-9564-5b3eb8bc8ce7
+        reconciliations: []
+        ref: comet-design
+        requiredCapabilities: []
+        retry: manual
+        runId: mini-booking
+        status: succeeded
+        stepId: full.design.document
+        type: invoke_skill
+      - attempt: 1
+        claim:
+          executorId: comet-classic-state
+          token: portable-94e05e86f8be187e59198f5f32e8ee2142d3101744559465581943767cc20818
+        executionOrigin:
+          workflow:
+            hash: 7ce8fdaf0677ac46e6ccb70901eeb1f45a032d4eac90d4af3ffd9a5d906f5bbe
+            id: comet-classic-full
+            version: "2"
+        id: mini-booking:9
+        input:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs: {}
+        inputHash: 771405f13755467493324c571e4d4dc7a1f096cb3f941ee5a2ca83094f829f3a
+        outcome:
+          actionId: mini-booking:9
+          attempt: 1
+          claimToken: portable-94e05e86f8be187e59198f5f32e8ee2142d3101744559465581943767cc20818
+          inputHash: 771405f13755467493324c571e4d4dc7a1f096cb3f941ee5a2ca83094f829f3a
+          outcomeId: 7ac69b1c-287c-457a-989d-3f82aaca568c
+          output:
+            boundBranch: feature/mini-booking
+            buildMode: autonomous
+            directOverride: false
+            isolation: current
+            reviewMode: standard
+            subagentDispatch: null
+            tddMode: tdd
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: 03cbb8de30c853161671a07f3f130ebfa46cf0ad0fa3c2413569673479a96a78
+            outcomeId: 7ac69b1c-287c-457a-989d-3f82aaca568c
+        reconciliations: []
+        ref: comet-build
+        requiredCapabilities: []
+        retry: manual
+        runId: mini-booking
+        status: succeeded
+        stepId: full.build.configure
+        type: invoke_skill
+      - attempt: 1
+        claim:
+          executorId: comet-classic-state
+          token: portable-37d3e12d1bdc7dcff981b82ac4fe7b2877a1aea4df97d5c86d9e03c4b053c65d
+        executionOrigin:
+          workflow:
+            hash: 7ce8fdaf0677ac46e6ccb70901eeb1f45a032d4eac90d4af3ffd9a5d906f5bbe
+            id: comet-classic-full
+            version: "2"
+        id: mini-booking:11
+        input:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs: {}
+        inputHash: 1ae09fcf1ad4e446751c4da3c832d61fd81007cb251e78be0d54bdcb0863ce04
+        outcome:
+          actionId: mini-booking:11
+          attempt: 1
+          claimToken: portable-37d3e12d1bdc7dcff981b82ac4fe7b2877a1aea4df97d5c86d9e03c4b053c65d
+          inputHash: 1ae09fcf1ad4e446751c4da3c832d61fd81007cb251e78be0d54bdcb0863ce04
+          outcomeId: 1254513e-a571-4acf-8e7a-0b8a8cdc01c4
+          output:
+            designEvidence:
+              contentHash: ae085df5e5e94aae7ea019faf161a9defac1951524b9433a924d4ee7763e2392
+              ref: docs/openspec/changes/mini-booking/design.md
+            plan: docs/superpowers/plans/2026-12-30-mini-booking.md
+            planEvidence:
+              contentHash: 1ae09fcf1ad4e446751c4da3c832d61fd81007cb251e78be0d54bdcb0863ce04
+              ref: docs/superpowers/plans/2026-12-30-mini-booking.md
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: f8d81340646e049324dd188e3a844e6de0d21b2da2a1058eef19604c2a4c55da
+            outcomeId: 1254513e-a571-4acf-8e7a-0b8a8cdc01c4
+        reconciliations: []
+        ref: comet-build
+        requiredCapabilities: []
+        retry: manual
+        runId: mini-booking
+        status: succeeded
+        stepId: full.build.plan
+        type: invoke_skill
+      - attempt: 1
+        claim:
+          executorId: comet-classic-state
+          sessionId: qoder-s1
+          token: portable-3a3c684883bc08ee1fe31e42081e5dc57f2a5dcb1031016c8fb413d44451337f
+        executionOrigin:
+          workflow:
+            hash: 7ce8fdaf0677ac46e6ccb70901eeb1f45a032d4eac90d4af3ffd9a5d906f5bbe
+            id: comet-classic-full
+            version: "2"
+        id: mini-booking:13
+        input:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs: {}
+        inputHash: 99e7a8a72789cbd5308741acdee2a6800bfd5ae0da37a9d16c6162fb16087d78
+        outcome:
+          actionId: mini-booking:13
+          attempt: 1
+          claimToken: portable-3a3c684883bc08ee1fe31e42081e5dc57f2a5dcb1031016c8fb413d44451337f
+          inputHash: 99e7a8a72789cbd5308741acdee2a6800bfd5ae0da37a9d16c6162fb16087d78
+          outcomeId: f170405a-3260-4fe7-89da-08f2088dd471
+          output:
+            checks:
+              - name: pytest (tests/)
+                note: 8 passed：核心三用例+校验+cancel-restore+详情404+非法payload400+状态守卫409
+                result: passed
+              - name: python app.py 启动 5001
+                note: /api/health 200；/api/services 6条全字段；/static/img/s1.jpg 200；schema v3 自动重建
+                result: passed
+              - name: 浏览器全链路抽查
+                note: 列表卡片/即时搜索筛选排序/空态/详情letterbox+议程+推荐/预约成功toast/localStorage持久化/取消undo名额回退/满额拒绝/校验
+                  全PASS；截图
+                  desktop_list.png、desktop_detail.png、desktop_bookings.png
+                result: passed
+              - name: 移动端 390px 单列
+                note: 浏览器工具不支持视口模拟；CSS @media(max-width:620px) 单列存在且 914px 两列行为已观察；待 Verify
+                  复核或接受偏差
+                result: not-run
+              - name: Build 风险任务独立审查
+                note: CodeReview：IMPORTANT(类型守卫500)与WARNING(cancel/restore竞态)已修复并补回归测试；无
+                  CRITICAL
+                result: passed
+            event: build-complete
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: c4046cd809c61fd8774bd9d5bde4b473e10bdc1390e32876f8931367545ab779
+            outcomeId: f170405a-3260-4fe7-89da-08f2088dd471
+        reconciliations: []
+        ref: comet-build
+        requiredCapabilities: []
+        retry: manual
+        runId: mini-booking
+        status: succeeded
+        stepId: full.build.execute
+        type: invoke_skill
+      - attempt: 1
+        claim:
+          executorId: comet-classic-guard
+          token: portable-c7a65b2b5b1cfcece983659e0d7f284903b66e220f78cc8385539538f408925d
+        executionOrigin:
+          workflow:
+            hash: 7ce8fdaf0677ac46e6ccb70901eeb1f45a032d4eac90d4af3ffd9a5d906f5bbe
+            id: comet-classic-full
+            version: "2"
+        id: mini-booking:14
+        input:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs: {}
+        inputHash: 7dc1d3bf597861e3c675cb54be6c17cffc1f7a670bcbbfe494eb9000b94593c3
+        outcome:
+          actionId: mini-booking:14
+          attempt: 1
+          claimToken: portable-c7a65b2b5b1cfcece983659e0d7f284903b66e220f78cc8385539538f408925d
+          inputHash: 7dc1d3bf597861e3c675cb54be6c17cffc1f7a670bcbbfe494eb9000b94593c3
+          outcomeId: dc0f12ad-76db-4243-b5c0-4034a669f42b
+          output:
+            checks:
+              - name: pytest (tests/)
+                note: 8 passed，含修复后回归（类型守卫/状态守卫）
+                result: passed
+              - name: python app.py 启动 5001
+                note: health 200；services 6 全字段；static 200；debug 默认关闭
+                result: passed
+              - name: 浏览器全链路
+                note: 列表/搜索/筛选/排序/空态/详情/预约/持久化/取消undo/满额/校验 PASS；截图 desktop_*.png
+                result: passed
+              - name: 移动端单列+导航抽屉
+                note: CSS 注入模拟 ≤620px：单列+汉堡抽屉三入口可达+跳转
+                  PASS（真实视口不可测，工具限制，已接受偏差）；mobile_390.png、mobile_nav_drawer.png
+                result: passed
+              - name: 详情页名额联动
+                note: "#dCap 158/200→159/200 即时更新，无需刷新"
+                result: passed
+              - name: 最终集成审查（独立）
+                note: CodeReview：CRITICAL 0；IMPORTANT(移动导航)/WARNING(名额联动) 已修复复验；SUGGESTION 记录于报告
+                result: passed
+              - name: 规格一致性
+                note: openspec apply state=all_done 12/12；21 需求映射实现；design 遵循
+                result: passed
+            event: verification-ready
+            verificationReport: docs/superpowers/reports/2026-12-30-mini-booking-verify.md
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: 43d946ad023376545568acd07ec71cd44096e9c6923e3206e516d20a3dee41ae
+            outcomeId: dc0f12ad-76db-4243-b5c0-4034a669f42b
+        reconciliations: []
+        ref: comet-verify
+        requiredCapabilities: []
+        retry: manual
+        runId: mini-booking
+        status: succeeded
+        stepId: full.verify.run
+        type: invoke_skill
+      - attempt: 1
+        claim:
+          executorId: comet-classic-state
+          token: portable-76e43d9021bbc070cf1a93d3f0e4a58ae97e815d4ca269621f47add3f3ac687f
+        executionOrigin:
+          workflow:
+            hash: 7ce8fdaf0677ac46e6ccb70901eeb1f45a032d4eac90d4af3ffd9a5d906f5bbe
+            id: comet-classic-full
+            version: "2"
+        id: mini-booking:16
+        input:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs: {}
+        inputHash: bc64949475da5e95ca72ab8b718a96747ce4bef1c14cb74d022400d9cfcfdc9b
+        outcome:
+          actionId: mini-booking:16
+          attempt: 1
+          claimToken: portable-76e43d9021bbc070cf1a93d3f0e4a58ae97e815d4ca269621f47add3f3ac687f
+          inputHash: bc64949475da5e95ca72ab8b718a96747ce4bef1c14cb74d022400d9cfcfdc9b
+          outcomeId: def6ad03-c78a-48fd-9291-1a7cae1dabd7
+          output:
+            summary: local：归档 mini-booking（OpenSpec 移入 archive、同步主
+              specs），单一归档提交含实现/归档/主spec/design/plan/验证报告/walkthrough；仓库无
+              remote，push/pr 不可用；保留无关未跟踪文件（.qoder/.comet/AGENTS.md/prototype/截图）
+            targetBranch: feature/mini-booking
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: 9c48244c805c0a05369af35932ab260ceef5c2c0d1ed4bc16a8f11c807abec77
+            outcomeId: def6ad03-c78a-48fd-9291-1a7cae1dabd7
+        reconciliations: []
+        ref: comet-archive
+        requiredCapabilities: []
+        retry: manual
+        runId: mini-booking
+        status: succeeded
+        stepId: full.archive.prepare
+        type: invoke_skill
+      - attempt: 1
+        claim:
+          executorId: comet-classic-archive-preflight
+          token: portable-fde834bd281cfbc9feac3857fb625879611fba0b53e519c8db33f68aa6897607
+        executionOrigin:
+          workflow:
+            hash: 7ce8fdaf0677ac46e6ccb70901eeb1f45a032d4eac90d4af3ffd9a5d906f5bbe
+            id: comet-classic-full
+            version: "2"
+        id: mini-booking:18
+        input:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs: {}
+        inputHash: 083387771fb12c3ee55aa7401f1e0236106778d772249c87dd35ad01cb9b9016
+        outcome:
+          actionId: mini-booking:18
+          attempt: 1
+          claimToken: portable-fde834bd281cfbc9feac3857fb625879611fba0b53e519c8db33f68aa6897607
+          inputHash: 083387771fb12c3ee55aa7401f1e0236106778d772249c87dd35ad01cb9b9016
+          outcomeId: 70fc0c6e-1636-4dd4-b47b-49efdf65fdec
+          output:
+            baseCommit: f18219f559e1589eb58631fc78895a0c2e74757c
+            deliveryAction: local
+            deliveryPaths:
+              - "3"
+              - desktop_bookings.png
+              - desktop_detail.png
+              - desktop_list.png
+              - desktop_list_current_viewport.png
+              - desktop_verify.png
+              - mobile_390.png
+              - mobile_390_attempt.png
+              - mobile_list.png
+              - mobile_nav_drawer.png
+              - test_screenshot_1.png
+              - test_screenshot_2.png
+            targetBranch: feature/mini-booking
+            verifiedBranch: feature/mini-booking
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: d4487ea8757d90784cce84066a6ef92ff43e929be71def2d26972c517010c2a7
+            outcomeId: 70fc0c6e-1636-4dd4-b47b-49efdf65fdec
+        reconciliations: []
+        ref: classic-archive-preflight
+        requiredCapabilities: []
+        retry: manual
+        runId: mini-booking
+        status: succeeded
+        stepId: full.archive.preflight
+        type: call_tool
+      - attempt: 1
+        claim:
+          executorId: comet-classic-archive
+          token: portable-e96c0a9026dbb9fe01c604e4ab4158d9397d92a6ad5869916d3ee133aff5b579
+        executionOrigin:
+          workflow:
+            hash: 7ce8fdaf0677ac46e6ccb70901eeb1f45a032d4eac90d4af3ffd9a5d906f5bbe
+            id: comet-classic-full
+            version: "2"
+        id: mini-booking:19
+        input:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs: {}
+        inputHash: 5125e4ea2c4ac550a2be600b6883733f854bb51f9a195889240245fd609498ca
+        outcome:
+          actionId: mini-booking:19
+          artifacts: []
+          attempt: 1
+          claimToken: portable-e96c0a9026dbb9fe01c604e4ab4158d9397d92a6ad5869916d3ee133aff5b579
+          inputHash: 5125e4ea2c4ac550a2be600b6883733f854bb51f9a195889240245fd609498ca
+          outcomeId: 7b570b55-f292-4dd3-a897-a3006a9fe7e9
+          output:
+            archiveDirectory: docs/openspec/changes/archive/2026-12-30-mini-booking
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: 0dd37fddddd7b8b39aed84094a8f2fd43d5ebc8a530051b3cd5c8bcdafde9c2a
+            outcomeId: 7b570b55-f292-4dd3-a897-a3006a9fe7e9
+        reconciliations: []
+        ref: classic-archive
+        requiredCapabilities: []
+        retry: manual
+        runId: mini-booking
+        status: succeeded
+        stepId: full.archive.execute
+        type: call_tool
+      - attempt: 1
+        id: mini-booking:20
+        input:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs: {}
+        inputHash: 5bc08111f3bf8d0b5ba6066dd7ee9652a7db46d61a1ddc78bdb32d477f082e90
+        protocolVersion: 1
+        receipts: []
+        reconciliations: []
+        ref: comet-archive
+        requiredCapabilities: []
+        retry: manual
+        runId: mini-booking
+        status: pending
+        stepId: full.archive.deliver
+        type: invoke_skill
+    actionContexts:
+      mini-booking:1:
+        results: {}
+        sequence: 1
+      mini-booking:11:
+        results: {}
+        sequence: 11
+      mini-booking:13:
+        results: {}
+        sequence: 13
+      mini-booking:14:
+        results: {}
+        sequence: 14
+      mini-booking:16:
+        results: {}
+        sequence: 16
+      mini-booking:18:
+        results: {}
+        sequence: 18
+      mini-booking:19:
+        results: {}
+        sequence: 19
+      mini-booking:20:
+        results: {}
+        sequence: 20
+      mini-booking:4:
+        results: {}
+        sequence: 4
+      mini-booking:5:
+        results: {}
+        sequence: 5
+      mini-booking:7:
+        results: {}
+        sequence: 7
+      mini-booking:9:
+        results: {}
+        sequence: 9
+    waits:
+      - id: mini-booking:3
+        stepId: full.open.confirm
+        sequence: 3
+        status: resolved
+        proposal:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs:
+            full.open:
+              event: open-complete
+            full.open.evidence:
+              contentHash: a674bd47163aa035892412b090593372b804824ede1c4ba47c62d8ed6c1f671c
+              ref: docs/openspec/changes/mini-booking
+        proposalHash: 64d0f7822abde8bb50af8dd7fa699fbd7a6c66b610275d5735226e8cdd9a6d0b
+        choices:
+          - approved
+          - rejected
+        results: {}
+        decision:
+          id: classic-open-a674bd47163aa035892412b090593372b804824ede1c4ba47c62d8ed6c1f671c
+          choice: approved
+          proposalHash: 64d0f7822abde8bb50af8dd7fa699fbd7a6c66b610275d5735226e8cdd9a6d0b
+      - id: mini-booking:6
+        stepId: full.design.confirm
+        sequence: 6
+        status: resolved
+        proposal:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs:
+            full.design.handoff:
+              handoffContext: docs/openspec/changes/mini-booking/proposal.md
+              handoffHash: ae3e74ba29f0e40a72456023927d4fae8e187e7a8f7c9e5330bb94e2ec1b13f8
+              proposal: 方案A:Jinja多页(列表/详情/我的预约/关于)+原生JS客户端即时搜索筛选排序;booking/包+app.py:5001;条件UPDATE原子名额+1/-1;current_date()可monkeypatch;undo按spec字面仅校验cancelled后+1(单浏览器假设);localStorage
+                mbBookings;user_version=2自动重建;pytest开发依赖。取舍:弃纯SPA(需Jinja)弃服务端筛选(6条)。风险:跨浏览器漂移/字体离线/并发写→单进程+原子UPDATE+回退栈。SpecPatch:无。
+              requirementsEvidence:
+                ref: docs/openspec/changes/mini-booking
+              sourceEvidence:
+                ref: docs/openspec/changes/mini-booking
+        proposalHash: 4ce4f8ec66ea4e0be676c7ba083a19c3f3e49cad284c187d30a04c261ceba523
+        choices:
+          - approved
+          - rejected
+        results: {}
+        decision:
+          id: classic-design-4ce4f8ec66ea4e0be676c7ba083a19c3f3e49cad284c187d30a04c261ceba523-approved
+          choice: approved
+          proposalHash: 4ce4f8ec66ea4e0be676c7ba083a19c3f3e49cad284c187d30a04c261ceba523
+      - id: mini-booking:10
+        stepId: full.build.confirm
+        sequence: 10
+        status: resolved
+        proposal:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs:
+            full.build.configure:
+              boundBranch: feature/mini-booking
+              buildMode: autonomous
+              directOverride: false
+              isolation: current
+              reviewMode: standard
+              subagentDispatch: null
+              tddMode: tdd
+        proposalHash: 462c7cbd238852f024ed2257d1995fc6f48d2a05ac9e61f901cefc0eb13ba5fe
+        choices:
+          - approved
+          - rejected
+        results: {}
+        decision:
+          id: 5b63dc45-0a54-40c0-8481-813295bfe817
+          choice: approved
+          proposalHash: 462c7cbd238852f024ed2257d1995fc6f48d2a05ac9e61f901cefc0eb13ba5fe
+      - id: mini-booking:17
+        stepId: full.archive.confirm
+        sequence: 17
+        status: resolved
+        proposal:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs:
+            full.archive.prepare:
+              summary: local：归档 mini-booking（OpenSpec 移入 archive、同步主
+                specs），单一归档提交含实现/归档/主spec/design/plan/验证报告/walkthrough；仓库无
+                remote，push/pr
+                不可用；保留无关未跟踪文件（.qoder/.comet/AGENTS.md/prototype/截图）
+              targetBranch: feature/mini-booking
+        proposalHash: 0563765a2d0e24cf12bda8a7e13032eac03e499f9daf3130bcebe7af5d51291d
+        choices:
+          - local
+          - push
+          - pr
+          - reverify
+          - later
+        results: {}
+        decision:
+          id: classic-archive-0563765a2d0e24cf12bda8a7e13032eac03e499f9daf3130bcebe7af5d51291d-local
+          choice: local
+          proposalHash: 0563765a2d0e24cf12bda8a7e13032eac03e499f9daf3130bcebe7af5d51291d
+    evidenceWaits:
+      - id: mini-booking:2
+        stepId: full.open.evidence
+        sequence: 2
+        kind: classic-open-artifacts
+        status: resolved
+        results: {}
+        receipt:
+          ref: docs/openspec/changes/mini-booking
+          contentHash: a674bd47163aa035892412b090593372b804824ede1c4ba47c62d8ed6c1f671c
+          submissionId: a1f2e0c6-e9fe-4688-bbcd-0b5ec9dc2724
+      - id: mini-booking:8
+        stepId: full.design.evidence
+        sequence: 8
+        kind: classic-design-document
+        status: resolved
+        results: {}
+        receipt:
+          ref: docs/openspec/changes/mini-booking/design.md
+          contentHash: ae085df5e5e94aae7ea019faf161a9defac1951524b9433a924d4ee7763e2392
+          submissionId: 59c5fa8b-2dfc-4d19-a068-af9861e9a79a
+      - id: mini-booking:12
+        stepId: full.build.plan.evidence
+        sequence: 12
+        kind: classic-build-plan
+        status: resolved
+        results: {}
+        receipt:
+          ref: docs/superpowers/plans/2026-12-30-mini-booking.md
+          contentHash: 1ae09fcf1ad4e446751c4da3c832d61fd81007cb251e78be0d54bdcb0863ce04
+          submissionId: 2b5dbff3-c9f4-46b4-b274-a3b1c9ab897a
+      - id: mini-booking:15
+        stepId: full.verify.report.evidence
+        sequence: 15
+        kind: classic-verification-report
+        status: resolved
+        results: {}
+        receipt:
+          ref: docs/superpowers/reports/2026-12-30-mini-booking-verify.md
+          contentHash: 7dc1d3bf597861e3c675cb54be6c17cffc1f7a670bcbbfe494eb9000b94593c3
+          submissionId: d7de3187-85fa-4e11-bb88-7df612a99596
+    ready: []
+    joins: {}
+    outputs: {}
+    children: []
+    lineage: []
+  sourceRevision: 31
+  sourceHash: bf787d4a6dddcd71158b5122c01322c12e859e56b3f6091f047228bf2d42fd21
+  pool:
+    version: 3
+    values:
+      - event: open-complete
+      - choice: approved
+        proposal:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs:
+            full.open:
+              event: open-complete
+            full.open.evidence:
+              contentHash: a674bd47163aa035892412b090593372b804824ede1c4ba47c62d8ed6c1f671c
+              ref: docs/openspec/changes/mini-booking
+      - contentHash: a674bd47163aa035892412b090593372b804824ede1c4ba47c62d8ed6c1f671c
+        ref: docs/openspec/changes/mini-booking
+      - contentHash: 0544308ffbbcaf43028c7b44a3b4ba5f83621d336cd9d71f33f5a090044e8567
+      - choice: approved
+        proposal:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs:
+            full.design.handoff:
+              handoffContext: docs/openspec/changes/mini-booking/proposal.md
+              handoffHash: ae3e74ba29f0e40a72456023927d4fae8e187e7a8f7c9e5330bb94e2ec1b13f8
+              proposal: 方案A:Jinja多页(列表/详情/我的预约/关于)+原生JS客户端即时搜索筛选排序;booking/包+app.py:5001;条件UPDATE原子名额+1/-1;current_date()可monkeypatch;undo按spec字面仅校验cancelled后+1(单浏览器假设);localStorage
+                mbBookings;user_version=2自动重建;pytest开发依赖。取舍:弃纯SPA(需Jinja)弃服务端筛选(6条)。风险:跨浏览器漂移/字体离线/并发写→单进程+原子UPDATE+回退栈。SpecPatch:无。
+              requirementsEvidence:
+                ref: docs/openspec/changes/mini-booking
+              sourceEvidence:
+                ref: docs/openspec/changes/mini-booking
+      - handoffContext: docs/openspec/changes/mini-booking/proposal.md
+        handoffHash: ae3e74ba29f0e40a72456023927d4fae8e187e7a8f7c9e5330bb94e2ec1b13f8
+        proposal: 方案A:Jinja多页(列表/详情/我的预约/关于)+原生JS客户端即时搜索筛选排序;booking/包+app.py:5001;条件UPDATE原子名额+1/-1;current_date()可monkeypatch;undo按spec字面仅校验cancelled后+1(单浏览器假设);localStorage
+          mbBookings;user_version=2自动重建;pytest开发依赖。取舍:弃纯SPA(需Jinja)弃服务端筛选(6条)。风险:跨浏览器漂移/字体离线/并发写→单进程+原子UPDATE+回退栈。SpecPatch:无。
+        requirementsEvidence:
+          ref: docs/openspec/changes/mini-booking
+        sourceEvidence:
+          ref: docs/openspec/changes/mini-booking
+      - designDoc: docs/openspec/changes/mini-booking/design.md
+      - contentHash: ae085df5e5e94aae7ea019faf161a9defac1951524b9433a924d4ee7763e2392
+        ref: docs/openspec/changes/mini-booking/design.md
+      - boundBranch: feature/mini-booking
+        buildMode: autonomous
+        directOverride: false
+        isolation: current
+        reviewMode: standard
+        subagentDispatch: null
+        tddMode: tdd
+      - choice: approved
+        proposal:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs:
+            full.build.configure:
+              boundBranch: feature/mini-booking
+              buildMode: autonomous
+              directOverride: false
+              isolation: current
+              reviewMode: standard
+              subagentDispatch: null
+              tddMode: tdd
+      - designEvidence:
+          contentHash: ae085df5e5e94aae7ea019faf161a9defac1951524b9433a924d4ee7763e2392
+          ref: docs/openspec/changes/mini-booking/design.md
+        plan: docs/superpowers/plans/2026-12-30-mini-booking.md
+        planEvidence:
+          contentHash: 1ae09fcf1ad4e446751c4da3c832d61fd81007cb251e78be0d54bdcb0863ce04
+          ref: docs/superpowers/plans/2026-12-30-mini-booking.md
+      - contentHash: 1ae09fcf1ad4e446751c4da3c832d61fd81007cb251e78be0d54bdcb0863ce04
+        ref: docs/superpowers/plans/2026-12-30-mini-booking.md
+      - checks:
+          - name: pytest (tests/)
+            note: 8 passed：核心三用例+校验+cancel-restore+详情404+非法payload400+状态守卫409
+            result: passed
+          - name: python app.py 启动 5001
+            note: /api/health 200；/api/services 6条全字段；/static/img/s1.jpg 200；schema v3 自动重建
+            result: passed
+          - name: 浏览器全链路抽查
+            note: 列表卡片/即时搜索筛选排序/空态/详情letterbox+议程+推荐/预约成功toast/localStorage持久化/取消undo名额回退/满额拒绝/校验
+              全PASS；截图 desktop_list.png、desktop_detail.png、desktop_bookings.png
+            result: passed
+          - name: 移动端 390px 单列
+            note: 浏览器工具不支持视口模拟；CSS @media(max-width:620px) 单列存在且 914px 两列行为已观察；待 Verify
+              复核或接受偏差
+            result: not-run
+          - name: Build 风险任务独立审查
+            note: CodeReview：IMPORTANT(类型守卫500)与WARNING(cancel/restore竞态)已修复并补回归测试；无
+              CRITICAL
+            result: passed
+        event: build-complete
+      - contentHash: 7dc1d3bf597861e3c675cb54be6c17cffc1f7a670bcbbfe494eb9000b94593c3
+        ref: docs/superpowers/reports/2026-12-30-mini-booking-verify.md
+      - checks:
+          - name: pytest (tests/)
+            note: 8 passed，含修复后回归（类型守卫/状态守卫）
+            result: passed
+          - name: python app.py 启动 5001
+            note: health 200；services 6 全字段；static 200；debug 默认关闭
+            result: passed
+          - name: 浏览器全链路
+            note: 列表/搜索/筛选/排序/空态/详情/预约/持久化/取消undo/满额/校验 PASS；截图 desktop_*.png
+            result: passed
+          - name: 移动端单列+导航抽屉
+            note: CSS 注入模拟 ≤620px：单列+汉堡抽屉三入口可达+跳转
+              PASS（真实视口不可测，工具限制，已接受偏差）；mobile_390.png、mobile_nav_drawer.png
+            result: passed
+          - name: 详情页名额联动
+            note: "#dCap 158/200→159/200 即时更新，无需刷新"
+            result: passed
+          - name: 最终集成审查（独立）
+            note: CodeReview：CRITICAL 0；IMPORTANT(移动导航)/WARNING(名额联动) 已修复复验；SUGGESTION 记录于报告
+            result: passed
+          - name: 规格一致性
+            note: openspec apply state=all_done 12/12；21 需求映射实现；design 遵循
+            result: passed
+        event: verification-ready
+        verificationReport: docs/superpowers/reports/2026-12-30-mini-booking-verify.md
+      - choice: local
+        proposal:
+          input:
+            change: mini-booking
+            changeDir: docs/openspec/changes/mini-booking
+            workspaceBaseline:
+              ref: 4847d839-6d1e-4666-b062-318433673257
+          outputs:
+            full.archive.prepare:
+              summary: local：归档 mini-booking（OpenSpec 移入 archive、同步主
+                specs），单一归档提交含实现/归档/主spec/design/plan/验证报告/walkthrough；仓库无
+                remote，push/pr
+                不可用；保留无关未跟踪文件（.qoder/.comet/AGENTS.md/prototype/截图）
+              targetBranch: feature/mini-booking
+      - summary: local：归档 mini-booking（OpenSpec 移入 archive、同步主
+          specs），单一归档提交含实现/归档/主spec/design/plan/验证报告/walkthrough；仓库无
+          remote，push/pr 不可用；保留无关未跟踪文件（.qoder/.comet/AGENTS.md/prototype/截图）
+        targetBranch: feature/mini-booking
+      - baseCommit: f18219f559e1589eb58631fc78895a0c2e74757c
+        deliveryAction: local
+        deliveryPaths:
+          - "3"
+          - desktop_bookings.png
+          - desktop_detail.png
+          - desktop_list.png
+          - desktop_list_current_viewport.png
+          - desktop_verify.png
+          - mobile_390.png
+          - mobile_390_attempt.png
+          - mobile_list.png
+          - mobile_nav_drawer.png
+          - test_screenshot_1.png
+          - test_screenshot_2.png
+        targetBranch: feature/mini-booking
+        verifiedBranch: feature/mini-booking
+      - archiveDirectory: docs/openspec/changes/archive/2026-12-30-mini-booking
+      - sequence: 9
+        value:
+          boundBranch: feature/mini-booking
+          buildMode: autonomous
+          directOverride: false
+          isolation: current
+          reviewMode: standard
+          subagentDispatch: null
+          tddMode: tdd
+      - sequence: 10
+        value:
+          choice: approved
+          proposal:
+            input:
+              change: mini-booking
+              changeDir: docs/openspec/changes/mini-booking
+              workspaceBaseline:
+                ref: 4847d839-6d1e-4666-b062-318433673257
+            outputs:
+              full.build.configure:
+                boundBranch: feature/mini-booking
+                buildMode: autonomous
+                directOverride: false
+                isolation: current
+                reviewMode: standard
+                subagentDispatch: null
+                tddMode: tdd
+      - sequence: 6
+        value:
+          choice: approved
+          proposal:
+            input:
+              change: mini-booking
+              changeDir: docs/openspec/changes/mini-booking
+              workspaceBaseline:
+                ref: 4847d839-6d1e-4666-b062-318433673257
+            outputs:
+              full.design.handoff:
+                handoffContext: docs/openspec/changes/mini-booking/proposal.md
+                handoffHash: ae3e74ba29f0e40a72456023927d4fae8e187e7a8f7c9e5330bb94e2ec1b13f8
+                proposal: 方案A:Jinja多页(列表/详情/我的预约/关于)+原生JS客户端即时搜索筛选排序;booking/包+app.py:5001;条件UPDATE原子名额+1/-1;current_date()可monkeypatch;undo按spec字面仅校验cancelled后+1(单浏览器假设);localStorage
+                  mbBookings;user_version=2自动重建;pytest开发依赖。取舍:弃纯SPA(需Jinja)弃服务端筛选(6条)。风险:跨浏览器漂移/字体离线/并发写→单进程+原子UPDATE+回退栈。SpecPatch:无。
+                requirementsEvidence:
+                  ref: docs/openspec/changes/mini-booking
+                sourceEvidence:
+                  ref: docs/openspec/changes/mini-booking
+      - sequence: 7
+        value:
+          designDoc: docs/openspec/changes/mini-booking/design.md
+      - sequence: 8
+        value:
+          contentHash: ae085df5e5e94aae7ea019faf161a9defac1951524b9433a924d4ee7763e2392
+          ref: docs/openspec/changes/mini-booking/design.md
+      - sequence: 5
+        value:
+          handoffContext: docs/openspec/changes/mini-booking/proposal.md
+          handoffHash: ae3e74ba29f0e40a72456023927d4fae8e187e7a8f7c9e5330bb94e2ec1b13f8
+          proposal: 方案A:Jinja多页(列表/详情/我的预约/关于)+原生JS客户端即时搜索筛选排序;booking/包+app.py:5001;条件UPDATE原子名额+1/-1;current_date()可monkeypatch;undo按spec字面仅校验cancelled后+1(单浏览器假设);localStorage
+            mbBookings;user_version=2自动重建;pytest开发依赖。取舍:弃纯SPA(需Jinja)弃服务端筛选(6条)。风险:跨浏览器漂移/字体离线/并发写→单进程+原子UPDATE+回退栈。SpecPatch:无。
+          requirementsEvidence:
+            ref: docs/openspec/changes/mini-booking
+          sourceEvidence:
+            ref: docs/openspec/changes/mini-booking
+      - sequence: 1
+        value:
+          event: open-complete
+      - sequence: 3
+        value:
+          choice: approved
+          proposal:
+            input:
+              change: mini-booking
+              changeDir: docs/openspec/changes/mini-booking
+              workspaceBaseline:
+                ref: 4847d839-6d1e-4666-b062-318433673257
+            outputs:
+              full.open:
+                event: open-complete
+              full.open.evidence:
+                contentHash: a674bd47163aa035892412b090593372b804824ede1c4ba47c62d8ed6c1f671c
+                ref: docs/openspec/changes/mini-booking
+      - sequence: 2
+        value:
+          contentHash: a674bd47163aa035892412b090593372b804824ede1c4ba47c62d8ed6c1f671c
+          ref: docs/openspec/changes/mini-booking
+      - sequence: 4
+        value:
+          contentHash: 0544308ffbbcaf43028c7b44a3b4ba5f83621d336cd9d71f33f5a090044e8567
+      - sequence: 11
+        value:
+          designEvidence:
+            contentHash: ae085df5e5e94aae7ea019faf161a9defac1951524b9433a924d4ee7763e2392
+            ref: docs/openspec/changes/mini-booking/design.md
+          plan: docs/superpowers/plans/2026-12-30-mini-booking.md
+          planEvidence:
+            contentHash: 1ae09fcf1ad4e446751c4da3c832d61fd81007cb251e78be0d54bdcb0863ce04
+            ref: docs/superpowers/plans/2026-12-30-mini-booking.md
+      - sequence: 12
+        value:
+          contentHash: 1ae09fcf1ad4e446751c4da3c832d61fd81007cb251e78be0d54bdcb0863ce04
+          ref: docs/superpowers/plans/2026-12-30-mini-booking.md
+      - sequence: 13
+        value:
+          checks:
+            - name: pytest (tests/)
+              note: 8 passed：核心三用例+校验+cancel-restore+详情404+非法payload400+状态守卫409
+              result: passed
+            - name: python app.py 启动 5001
+              note: /api/health 200；/api/services 6条全字段；/static/img/s1.jpg 200；schema v3 自动重建
+              result: passed
+            - name: 浏览器全链路抽查
+              note: 列表卡片/即时搜索筛选排序/空态/详情letterbox+议程+推荐/预约成功toast/localStorage持久化/取消undo名额回退/满额拒绝/校验
+                全PASS；截图
+                desktop_list.png、desktop_detail.png、desktop_bookings.png
+              result: passed
+            - name: 移动端 390px 单列
+              note: 浏览器工具不支持视口模拟；CSS @media(max-width:620px) 单列存在且 914px 两列行为已观察；待 Verify
+                复核或接受偏差
+              result: not-run
+            - name: Build 风险任务独立审查
+              note: CodeReview：IMPORTANT(类型守卫500)与WARNING(cancel/restore竞态)已修复并补回归测试；无
+                CRITICAL
+              result: passed
+          event: build-complete
+      - sequence: 15
+        value:
+          contentHash: 7dc1d3bf597861e3c675cb54be6c17cffc1f7a670bcbbfe494eb9000b94593c3
+          ref: docs/superpowers/reports/2026-12-30-mini-booking-verify.md
+      - sequence: 14
+        value:
+          checks:
+            - name: pytest (tests/)
+              note: 8 passed，含修复后回归（类型守卫/状态守卫）
+              result: passed
+            - name: python app.py 启动 5001
+              note: health 200；services 6 全字段；static 200；debug 默认关闭
+              result: passed
+            - name: 浏览器全链路
+              note: 列表/搜索/筛选/排序/空态/详情/预约/持久化/取消undo/满额/校验 PASS；截图 desktop_*.png
+              result: passed
+            - name: 移动端单列+导航抽屉
+              note: CSS 注入模拟 ≤620px：单列+汉堡抽屉三入口可达+跳转
+                PASS（真实视口不可测，工具限制，已接受偏差）；mobile_390.png、mobile_nav_drawer.png
+              result: passed
+            - name: 详情页名额联动
+              note: "#dCap 158/200→159/200 即时更新，无需刷新"
+              result: passed
+            - name: 最终集成审查（独立）
+              note: CodeReview：CRITICAL 0；IMPORTANT(移动导航)/WARNING(名额联动) 已修复复验；SUGGESTION 记录于报告
+              result: passed
+            - name: 规格一致性
+              note: openspec apply state=all_done 12/12；21 需求映射实现；design 遵循
+              result: passed
+          event: verification-ready
+          verificationReport: docs/superpowers/reports/2026-12-30-mini-booking-verify.md
+      - sequence: 17
+        value:
+          choice: local
+          proposal:
+            input:
+              change: mini-booking
+              changeDir: docs/openspec/changes/mini-booking
+              workspaceBaseline:
+                ref: 4847d839-6d1e-4666-b062-318433673257
+            outputs:
+              full.archive.prepare:
+                summary: local：归档 mini-booking（OpenSpec 移入 archive、同步主
+                  specs），单一归档提交含实现/归档/主spec/design/plan/验证报告/walkthrough；仓库无
+                  remote，push/pr
+                  不可用；保留无关未跟踪文件（.qoder/.comet/AGENTS.md/prototype/截图）
+                targetBranch: feature/mini-booking
+      - sequence: 16
+        value:
+          summary: local：归档 mini-booking（OpenSpec 移入 archive、同步主
+            specs），单一归档提交含实现/归档/主spec/design/plan/验证报告/walkthrough；仓库无
+            remote，push/pr 不可用；保留无关未跟踪文件（.qoder/.comet/AGENTS.md/prototype/截图）
+          targetBranch: feature/mini-booking
+      - sequence: 18
+        value:
+          baseCommit: f18219f559e1589eb58631fc78895a0c2e74757c
+          deliveryAction: local
+          deliveryPaths:
+            - "3"
+            - desktop_bookings.png
+            - desktop_detail.png
+            - desktop_list.png
+            - desktop_list_current_viewport.png
+            - desktop_verify.png
+            - mobile_390.png
+            - mobile_390_attempt.png
+            - mobile_list.png
+            - mobile_nav_drawer.png
+            - test_screenshot_1.png
+            - test_screenshot_2.png
+          targetBranch: feature/mini-booking
+          verifiedBranch: feature/mini-booking
+      - sequence: 19
+        value:
+          archiveDirectory: docs/openspec/changes/archive/2026-12-30-mini-booking
+    nodes:
+      - key: full.open
+        value: 0
+        left: null
+        right: null
+        height: 1
+      - key: full.open.evidence
+        value: 2
+        left: null
+        right: null
+        height: 1
+      - key: full.open.confirm
+        value: 1
+        left: 0
+        right: 1
+        height: 2
+      - key: full.open.revalidate
+        value: 3
+        left: null
+        right: null
+        height: 1
+      - key: full.open.evidence
+        value: 2
+        left: null
+        right: 3
+        height: 2
+      - key: full.open.confirm
+        value: 1
+        left: 0
+        right: 4
+        height: 3
+      - key: full.design.confirm
+        value: 4
+        left: null
+        right: null
+        height: 1
+      - key: full.open
+        value: 0
+        left: null
+        right: null
+        height: 1
+      - key: full.design.handoff
+        value: 5
+        left: 6
+        right: 7
+        height: 2
+      - key: full.open.confirm
+        value: 1
+        left: 8
+        right: 4
+        height: 3
+      - key: full.design.confirm
+        value: 4
+        left: null
+        right: null
+        height: 1
+      - key: full.design.evidence
+        value: 7
+        left: null
+        right: null
+        height: 1
+      - key: full.design.document
+        value: 6
+        left: 10
+        right: 11
+        height: 2
+      - key: full.design.handoff
+        value: 5
+        left: 12
+        right: 7
+        height: 3
+      - key: full.open.confirm
+        value: 1
+        left: 13
+        right: 4
+        height: 4
+      - key: full.build.configure
+        value: 8
+        left: null
+        right: null
+        height: 1
+      - key: full.design.confirm
+        value: 4
+        left: null
+        right: null
+        height: 1
+      - key: full.build.confirm
+        value: 9
+        left: 15
+        right: 16
+        height: 2
+      - key: full.design.handoff
+        value: 5
+        left: 11
+        right: 7
+        height: 2
+      - key: full.design.document
+        value: 6
+        left: 17
+        right: 18
+        height: 3
+      - key: full.open.confirm
+        value: 1
+        left: 19
+        right: 4
+        height: 4
+      - key: full.build.plan
+        value: 10
+        left: null
+        right: null
+        height: 1
+      - key: full.design.confirm
+        value: 4
+        left: null
+        right: null
+        height: 1
+      - key: full.build.plan.evidence
+        value: 11
+        left: 21
+        right: 22
+        height: 2
+      - key: full.build.confirm
+        value: 9
+        left: 15
+        right: 23
+        height: 3
+      - key: full.open.confirm
+        value: 1
+        left: 18
+        right: 4
+        height: 3
+      - key: full.design.document
+        value: 6
+        left: 24
+        right: 25
+        height: 4
+      - key: full.build.execute
+        value: 12
+        left: null
+        right: null
+        height: 1
+      - key: full.build.confirm
+        value: 9
+        left: 15
+        right: 27
+        height: 2
+      - key: full.build.plan.evidence
+        value: 11
+        left: null
+        right: 22
+        height: 2
+      - key: full.build.plan
+        value: 10
+        left: 28
+        right: 29
+        height: 3
+      - key: full.design.document
+        value: 6
+        left: 30
+        right: 25
+        height: 4
+      - key: full.open.evidence
+        value: 2
+        left: null
+        right: null
+        height: 1
+      - key: full.verify.run
+        value: 14
+        left: null
+        right: null
+        height: 1
+      - key: full.verify.report.evidence
+        value: 13
+        left: null
+        right: 33
+        height: 2
+      - key: full.open.revalidate
+        value: 3
+        left: 32
+        right: 34
+        height: 3
+      - key: full.open.confirm
+        value: 1
+        left: 18
+        right: 35
+        height: 4
+      - key: full.design.document
+        value: 6
+        left: 30
+        right: 36
+        height: 5
+      - key: full.archive.confirm
+        value: 15
+        left: null
+        right: null
+        height: 1
+      - key: full.build.configure
+        value: 8
+        left: null
+        right: null
+        height: 1
+      - key: full.archive.prepare
+        value: 16
+        left: 38
+        right: 39
+        height: 2
+      - key: full.build.confirm
+        value: 9
+        left: 40
+        right: 27
+        height: 3
+      - key: full.build.plan
+        value: 10
+        left: 41
+        right: 29
+        height: 4
+      - key: full.design.document
+        value: 6
+        left: 42
+        right: 36
+        height: 5
+      - key: full.archive.preflight
+        value: 17
+        left: null
+        right: null
+        height: 1
+      - key: full.archive.confirm
+        value: 15
+        left: null
+        right: 44
+        height: 2
+      - key: full.build.confirm
+        value: 9
+        left: 39
+        right: 27
+        height: 2
+      - key: full.archive.prepare
+        value: 16
+        left: 45
+        right: 46
+        height: 3
+      - key: full.build.plan
+        value: 10
+        left: 47
+        right: 29
+        height: 4
+      - key: full.design.document
+        value: 6
+        left: 48
+        right: 36
+        height: 5
+      - key: full.archive.confirm
+        value: 15
+        left: null
+        right: null
+        height: 1
+      - key: full.archive.preflight
+        value: 17
+        left: null
+        right: null
+        height: 1
+      - key: full.archive.execute
+        value: 18
+        left: 50
+        right: 51
+        height: 2
+      - key: full.archive.prepare
+        value: 16
+        left: 52
+        right: 46
+        height: 3
+      - key: full.build.plan
+        value: 10
+        left: 53
+        right: 29
+        height: 4
+      - key: full.design.document
+        value: 6
+        left: 54
+        right: 36
+        height: 5
+      - key: full.build.configure
+        value: 19
+        left: null
+        right: null
+        height: 1
+      - key: full.design.confirm
+        value: 21
+        left: null
+        right: null
+        height: 1
+      - key: full.build.confirm
+        value: 20
+        left: 56
+        right: 57
+        height: 2
+      - key: full.design.evidence
+        value: 23
+        left: null
+        right: null
+        height: 1
+      - key: full.open
+        value: 25
+        left: null
+        right: null
+        height: 1
+      - key: full.design.handoff
+        value: 24
+        left: 59
+        right: 60
+        height: 2
+      - key: full.open.revalidate
+        value: 28
+        left: null
+        right: null
+        height: 1
+      - key: full.open.evidence
+        value: 27
+        left: null
+        right: 62
+        height: 2
+      - key: full.open.confirm
+        value: 26
+        left: 61
+        right: 63
+        height: 3
+      - key: full.design.document
+        value: 22
+        left: 58
+        right: 64
+        height: 4
+      - key: full.build.plan
+        value: 29
+        left: null
+        right: null
+        height: 1
+      - key: full.design.confirm
+        value: 21
+        left: null
+        right: null
+        height: 1
+      - key: full.build.plan.evidence
+        value: 30
+        left: 66
+        right: 67
+        height: 2
+      - key: full.build.confirm
+        value: 20
+        left: 56
+        right: 68
+        height: 3
+      - key: full.design.document
+        value: 22
+        left: 69
+        right: 64
+        height: 4
+      - key: full.build.execute
+        value: 31
+        left: null
+        right: null
+        height: 1
+      - key: full.build.confirm
+        value: 20
+        left: 56
+        right: 71
+        height: 2
+      - key: full.build.plan.evidence
+        value: 30
+        left: null
+        right: 67
+        height: 2
+      - key: full.build.plan
+        value: 29
+        left: 72
+        right: 73
+        height: 3
+      - key: full.design.document
+        value: 22
+        left: 74
+        right: 64
+        height: 4
+      - key: full.open.evidence
+        value: 27
+        left: null
+        right: null
+        height: 1
+      - key: full.verify.run
+        value: 33
+        left: null
+        right: null
+        height: 1
+      - key: full.verify.report.evidence
+        value: 32
+        left: null
+        right: 77
+        height: 2
+      - key: full.open.revalidate
+        value: 28
+        left: 76
+        right: 78
+        height: 3
+      - key: full.open.confirm
+        value: 26
+        left: 61
+        right: 79
+        height: 4
+      - key: full.design.document
+        value: 22
+        left: 74
+        right: 80
+        height: 5
+      - key: full.archive.confirm
+        value: 34
+        left: null
+        right: null
+        height: 1
+      - key: full.build.configure
+        value: 19
+        left: null
+        right: null
+        height: 1
+      - key: full.archive.prepare
+        value: 35
+        left: 82
+        right: 83
+        height: 2
+      - key: full.build.confirm
+        value: 20
+        left: 84
+        right: 71
+        height: 3
+      - key: full.build.plan
+        value: 29
+        left: 85
+        right: 73
+        height: 4
+      - key: full.design.document
+        value: 22
+        left: 86
+        right: 80
+        height: 5
+      - key: full.archive.preflight
+        value: 36
+        left: null
+        right: null
+        height: 1
+      - key: full.archive.confirm
+        value: 34
+        left: null
+        right: 88
+        height: 2
+      - key: full.build.confirm
+        value: 20
+        left: 83
+        right: 71
+        height: 2
+      - key: full.archive.prepare
+        value: 35
+        left: 89
+        right: 90
+        height: 3
+      - key: full.build.plan
+        value: 29
+        left: 91
+        right: 73
+        height: 4
+      - key: full.design.document
+        value: 22
+        left: 92
+        right: 80
+        height: 5
+      - key: full.archive.confirm
+        value: 34
+        left: null
+        right: null
+        height: 1
+      - key: full.archive.preflight
+        value: 36
+        left: null
+        right: null
+        height: 1
+      - key: full.archive.execute
+        value: 37
+        left: 94
+        right: 95
+        height: 2
+      - key: full.archive.prepare
+        value: 35
+        left: 96
+        right: 90
+        height: 3
+      - key: full.build.plan
+        value: 29
+        left: 97
+        right: 73
+        height: 4
+      - key: full.design.document
+        value: 22
+        left: 98
+        right: 80
+        height: 5
+      - key: full.open
+        value: 25
+        left: null
+        right: null
+        height: 1
+      - key: full.open.evidence
+        value: 27
+        left: null
+        right: null
+        height: 1
+      - key: full.open.confirm
+        value: 26
+        left: 100
+        right: 101
+        height: 2
+      - key: full.open.revalidate
+        value: 28
+        left: null
+        right: null
+        height: 1
+      - key: full.open.evidence
+        value: 27
+        left: null
+        right: 103
+        height: 2
+      - key: full.open.confirm
+        value: 26
+        left: 100
+        right: 104
+        height: 3
+      - key: full.design.confirm
+        value: 21
+        left: null
+        right: null
+        height: 1
+      - key: full.open
+        value: 25
+        left: null
+        right: null
+        height: 1
+      - key: full.design.handoff
+        value: 24
+        left: 106
+        right: 107
+        height: 2
+      - key: full.open.confirm
+        value: 26
+        left: 108
+        right: 104
+        height: 3
+      - key: full.design.confirm
+        value: 21
+        left: null
+        right: null
+        height: 1
+      - key: full.design.evidence
+        value: 23
+        left: null
+        right: null
+        height: 1
+      - key: full.design.document
+        value: 22
+        left: 110
+        right: 111
+        height: 2
+      - key: full.design.handoff
+        value: 24
+        left: 112
+        right: 107
+        height: 3
+      - key: full.open.confirm
+        value: 26
+        left: 113
+        right: 104
+        height: 4
+      - key: full.open.evidence
+        value: 27
+        left: null
+        right: null
+        height: 1
+      - key: full.open
+        value: 25
+        left: null
+        right: 115
+        height: 2
+      - key: full.design.handoff
+        value: 24
+        left: null
+        right: null
+        height: 1
+      - key: full.open.confirm
+        value: 26
+        left: null
+        right: null
+        height: 1
+      - key: full.open.revalidate
+        value: 28
+        left: null
+        right: null
+        height: 1
+      - key: full.open.evidence
+        value: 27
+        left: 118
+        right: 119
+        height: 2
+      - key: full.open
+        value: 25
+        left: 117
+        right: 120
+        height: 3
+      - key: full.build.configure
+        value: 19
+        left: null
+        right: null
+        height: 1
+      - key: full.design.document
+        value: 22
+        left: null
+        right: null
+        height: 1
+      - key: full.design.handoff
+        value: 24
+        left: null
+        right: null
+        height: 1
+      - key: full.design.evidence
+        value: 23
+        left: 123
+        right: 124
+        height: 2
+      - key: full.design.confirm
+        value: 21
+        left: 122
+        right: 125
+        height: 3
+      - key: full.open
+        value: 25
+        left: 126
+        right: 120
+        height: 4
+      - key: full.archive.prepare
+        value: 35
+        left: null
+        right: null
+        height: 1
+      - key: full.build.confirm
+        value: 20
+        left: null
+        right: null
+        height: 1
+      - key: full.build.configure
+        value: 19
+        left: 128
+        right: 129
+        height: 2
+      - key: full.build.plan.evidence
+        value: 30
+        left: null
+        right: null
+        height: 1
+      - key: full.build.plan
+        value: 29
+        left: null
+        right: 131
+        height: 2
+      - key: full.build.execute
+        value: 31
+        left: 130
+        right: 132
+        height: 3
+      - key: full.open.revalidate
+        value: 28
+        left: null
+        right: null
+        height: 1
+      - key: full.verify.run
+        value: 33
+        left: null
+        right: null
+        height: 1
+      - key: full.verify.report.evidence
+        value: 32
+        left: 134
+        right: 135
+        height: 2
+      - key: full.open.evidence
+        value: 27
+        left: 118
+        right: 136
+        height: 3
+      - key: full.open
+        value: 25
+        left: 125
+        right: 137
+        height: 4
+      - key: full.design.confirm
+        value: 21
+        left: 133
+        right: 138
+        height: 5
+      - key: full.open
+        value: 25
+        left: null
+        right: null
+        height: 1
+      - key: full.design.confirm
+        value: 21
+        left: null
+        right: null
+        height: 1
+      - key: full.design.handoff
+        value: 24
+        left: null
+        right: null
+        height: 1
+      - key: full.design.document
+        value: 22
+        left: 141
+        right: 142
+        height: 2
+      - key: full.open.confirm
+        value: 26
+        left: null
+        right: null
+        height: 1
+      - key: full.open.revalidate
+        value: 28
+        left: null
+        right: null
+        height: 1
+      - key: full.open.evidence
+        value: 27
+        left: 144
+        right: 145
+        height: 2
+      - key: full.open
+        value: 25
+        left: 143
+        right: 146
+        height: 3
+      - key: full.build.configure
+        value: 19
+        left: null
+        right: null
+        height: 1
+      - key: full.build.plan
+        value: 29
+        left: null
+        right: null
+        height: 1
+      - key: full.build.confirm
+        value: 20
+        left: 148
+        right: 149
+        height: 2
+      - key: full.design.document
+        value: 22
+        left: null
+        right: null
+        height: 1
+      - key: full.design.handoff
+        value: 24
+        left: null
+        right: null
+        height: 1
+      - key: full.design.evidence
+        value: 23
+        left: 151
+        right: 152
+        height: 2
+      - key: full.design.confirm
+        value: 21
+        left: 150
+        right: 153
+        height: 3
+      - key: full.open
+        value: 25
+        left: 154
+        right: 146
+        height: 4
+      - key: full.build.execute
+        value: 31
+        left: null
+        right: null
+        height: 1
+      - key: full.build.plan.evidence
+        value: 30
+        left: null
+        right: null
+        height: 1
+      - key: full.build.plan
+        value: 29
+        left: 156
+        right: 157
+        height: 2
+      - key: full.build.confirm
+        value: 20
+        left: 148
+        right: 158
+        height: 3
+      - key: full.verify.run
+        value: 33
+        left: null
+        right: null
+        height: 1
+      - key: full.open.revalidate
+        value: 28
+        left: null
+        right: 160
+        height: 2
+      - key: full.open.evidence
+        value: 27
+        left: 144
+        right: 161
+        height: 3
+      - key: full.open
+        value: 25
+        left: 153
+        right: 162
+        height: 4
+      - key: full.design.confirm
+        value: 21
+        left: 159
+        right: 163
+        height: 5
+    maps:
+      - null
+      - 2
+      - 5
+      - 9
+      - 14
+      - 20
+      - 26
+      - 31
+      - 37
+      - 43
+      - 49
+      - 55
+      - 65
+      - 70
+      - 75
+      - 81
+      - 87
+      - 93
+      - 99
+      - 102
+      - 105
+      - 109
+      - 114
+      - 116
+      - 121
+      - 127
+      - 139
+      - 140
+      - 147
+      - 155
+      - 164
+    bindings:
+      - path:
+          - actions
+          - "0"
+          - input
+          - outputs
+        map: 0
+      - path:
+          - actions
+          - "1"
+          - input
+          - outputs
+        map: 1
+      - path:
+          - actions
+          - "2"
+          - input
+          - outputs
+        map: 2
+      - path:
+          - actions
+          - "3"
+          - input
+          - outputs
+        map: 3
+      - path:
+          - actions
+          - "4"
+          - input
+          - outputs
+        map: 4
+      - path:
+          - actions
+          - "5"
+          - input
+          - outputs
+        map: 5
+      - path:
+          - actions
+          - "6"
+          - input
+          - outputs
+        map: 6
+      - path:
+          - actions
+          - "7"
+          - input
+          - outputs
+        map: 7
+      - path:
+          - actions
+          - "8"
+          - input
+          - outputs
+        map: 8
+      - path:
+          - actions
+          - "9"
+          - input
+          - outputs
+        map: 9
+      - path:
+          - actions
+          - "10"
+          - input
+          - outputs
+        map: 10
+      - path:
+          - actions
+          - "11"
+          - input
+          - outputs
+        map: 11
+      - path:
+          - actionContexts
+          - mini-booking:1
+          - results
+        map: 0
+      - path:
+          - actionContexts
+          - mini-booking:11
+          - results
+        map: 12
+      - path:
+          - actionContexts
+          - mini-booking:13
+          - results
+        map: 13
+      - path:
+          - actionContexts
+          - mini-booking:14
+          - results
+        map: 14
+      - path:
+          - actionContexts
+          - mini-booking:16
+          - results
+        map: 15
+      - path:
+          - actionContexts
+          - mini-booking:18
+          - results
+        map: 16
+      - path:
+          - actionContexts
+          - mini-booking:19
+          - results
+        map: 17
+      - path:
+          - actionContexts
+          - mini-booking:20
+          - results
+        map: 18
+      - path:
+          - actionContexts
+          - mini-booking:4
+          - results
+        map: 19
+      - path:
+          - actionContexts
+          - mini-booking:5
+          - results
+        map: 20
+      - path:
+          - actionContexts
+          - mini-booking:7
+          - results
+        map: 21
+      - path:
+          - actionContexts
+          - mini-booking:9
+          - results
+        map: 22
+      - path:
+          - outputs
+        map: 18
+      - path:
+          - waits
+          - "0"
+          - results
+        map: 23
+      - path:
+          - waits
+          - "1"
+          - results
+        map: 24
+      - path:
+          - waits
+          - "2"
+          - results
+        map: 25
+      - path:
+          - waits
+          - "3"
+          - results
+        map: 26
+      - path:
+          - evidenceWaits
+          - "0"
+          - results
+        map: 27
+      - path:
+          - evidenceWaits
+          - "1"
+          - results
+        map: 28
+      - path:
+          - evidenceWaits
+          - "2"
+          - results
+        map: 29
+      - path:
+          - evidenceWaits
+          - "3"
+          - results
+        map: 30
+  storageHash: e7b3fbf772be06ae201c8e69f97de2feef9710b53cc01ca3d78fdfb5643ddd32
+direct_override: false
+handoff_context: docs/openspec/changes/archive/2026-12-30-mini-booking/proposal.md
+handoff_hash: ae3e74ba29f0e40a72456023927d4fae8e187e7a8f7c9e5330bb94e2ec1b13f8
+classic_profile: null
+classic_migration: null
+check_epoch: 6

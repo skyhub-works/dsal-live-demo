@@ -10,11 +10,21 @@ from .db import get_db
 bp = Blueprint("api", __name__, url_prefix="/api")
 
 
+def badge_for(reg, cap):
+    """狀態徽章三檔閾值（展示層，見 list-card-badge delta spec）"""
+    if reg >= cap:
+        return "full"
+    if cap > 0 and reg / cap >= 0.8:
+        return "almost_full"
+    return "open"
+
+
 def service_to_dict(row):
     """sqlite Row → dict，JSON 字符串字段解析為列表"""
     d = dict(row)
     for key in ("desc", "agenda", "tags"):
         d[key] = json.loads(d[key])
+    d["badge"] = badge_for(d["reg"], d["cap"])
     return d
 
 

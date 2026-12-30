@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>变更说明 · 列表卡片新增状态徽章（報名中 jade／即將滿額 amber／已滿 coral）与剩餘名額文本；阈值 reg&gt;=cap 已满、&gt;=80% 即将满额；仅展示层+badge query 字段，不改业务规则。</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --page: #fafbfc;
+  --ink: #202a35;
+  --muted: #566575;
+  --line: #dbe2e8;
+  --accent: #245b85;
+  --highlight: #edf3f7;
+  --hover: #e9eef3;
+  --code-bg: #edf0f4;
+  --code-ink: #263443;
+  --success: #236d4f;
+  --failure: #a83131;
+  --text: 15px;
+  --small: 13px;
+  --label: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #181d23;
+    --ink: #e4eaf0;
+    --muted: #a4b1be;
+    --line: #35404b;
+    --accent: #94c6ec;
+    --highlight: #222e39;
+    --hover: #27323d;
+    --code-bg: #10161d;
+    --code-ink: #e0e8f0;
+    --success: #8ed8b5;
+    --failure: #ffb0a8;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: var(--text)/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main { max-width: 1040px; margin: auto; padding: 32px 32px 48px; }
+.eyebrow { color: var(--accent); font-size: var(--label); font-weight: 500; letter-spacing: .08em; }
+h1 { margin: 8px 0 12px; max-width: 32em; font-size: 28px; font-weight: 500; line-height: 1.4; letter-spacing: -.02em; overflow-wrap: anywhere; }
+h2 { margin: 0; font-size: 18px; font-weight: 500; line-height: 1.5; overflow-wrap: anywhere; }
+h3 { margin: 0 0 4px; color: var(--muted); font-size: var(--label); font-weight: 500; }
+p { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+strong { font-weight: 500; }
+.meta { margin-bottom: 24px; color: var(--muted); font-size: var(--small); overflow-wrap: anywhere; }
+.meta p + p { margin-top: 2px; }
+article { padding: 20px 0 12px; border-top: 1px solid var(--line); }
+article header { display: flex; align-items: baseline; gap: 12px; margin-bottom: 12px; }
+.number { color: var(--muted); font: var(--label)/1.5 ui-monospace, Consolas, monospace; font-variant-numeric: tabular-nums; }
+.comparison { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+.comparison section { min-width: 0; padding: 12px; }
+.after { background: var(--highlight); border-radius: 4px; }
+.after h3 { color: var(--accent); }
+.reason { margin-top: 12px; font-size: var(--small); color: var(--muted); }
+.reason strong { margin-right: 8px; color: var(--ink); }
+summary { min-height: 44px; padding: 10px 4px; cursor: pointer; font-size: var(--small); font-weight: 500; border-radius: 4px; }
+summary:hover { background: var(--hover); }
+summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.count, .tag { color: var(--muted); font-size: var(--label); font-weight: 400; }
+.count { margin-left: 4px; font-variant-numeric: tabular-nums; }
+.file { min-width: 0; padding: 0 0 16px; scroll-margin-top: 20px; }
+.file:target { outline: 2px solid var(--accent); outline-offset: 4px; }
+.file-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
+.file-heading code { min-width: 0; font-size: var(--small); overflow-wrap: anywhere; }
+.tag { white-space: nowrap; }
+pre { margin: 8px 0 0; padding: 12px 16px; overflow: auto; background: var(--code-bg); color: var(--code-ink); border-radius: 4px; font: var(--small)/1.65 ui-monospace, Consolas, monospace; tab-size: 2; }
+footer { margin-top: 12px; padding-top: 20px; border-top: 1px solid var(--line); }
+footer h2 { margin-bottom: 8px; }
+.check { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.status { padding-top: 2px; font-size: var(--label); font-weight: 500; }
+.passed { color: var(--success); }
+.failed { color: var(--failure); }
+.not-run, .unknown { color: var(--muted); }
+.check p { margin-top: 2px; color: var(--muted); font-size: var(--small); }
+.more { border-top: 1px solid var(--line); }
+.more > summary { padding-block: 12px; }
+.diagram { margin: 0; padding: 20px 0; border-top: 1px solid var(--line); }
+.diagram figcaption { margin-bottom: 12px; font-size: 18px; font-weight: 500; overflow-wrap: anywhere; }
+.diagram-svg { display: block; max-width: 100%; height: auto; margin: auto; overflow: visible; font: 13px system-ui, -apple-system, "Segoe UI", sans-serif; }
+.diagram-svg text { fill: var(--ink); }
+.diagram-edge { fill: none; stroke: var(--muted); stroke-width: 1.5; }
+.diagram-svg marker path { fill: var(--muted); }
+.diagram-edge-label { fill: var(--page); }
+.diagram-svg .diagram-edge-text { fill: var(--muted); font-size: 12px; }
+.diagram-node rect { fill: var(--page); stroke: var(--line); stroke-width: 1.5; }
+.diagram-node.modified rect { fill: var(--highlight); stroke: var(--accent); }
+.diagram-node.added rect { stroke: var(--success); }
+.diagram-node.deleted rect { stroke: var(--failure); stroke-dasharray: 4 3; }
+.diagram-svg .diagram-kind { fill: var(--muted); font-size: 11px; }
+.diagram-node[href] { cursor: pointer; }
+.diagram-node[href]:hover rect, .diagram-node[href]:focus-visible rect { stroke: var(--accent); stroke-width: 2.5; }
+.diagram-node[href]:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.diagram-hint { margin-top: 12px; color: var(--muted); font-size: var(--small); text-align: center; }
+.diagram-comparison { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 16px; }
+.diagram-comparison > section { min-width: 0; padding: 12px; border: 1px solid var(--line); border-radius: 4px; }
+.diagram-comparison > section > h3 { margin-bottom: 12px; }
+.diagram-compact { display: none; }
+@media (max-width: 999px) {
+  .diagram-wide { display: none; }
+  .diagram-compact { display: block; }
+}
+@media (max-width: 640px) {
+  main { padding: 24px 16px 32px; }
+  h1 { font-size: 24px; }
+  .meta { margin-bottom: 20px; }
+  article { padding-top: 16px; }
+  article header { gap: 8px; }
+  .comparison { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .check { grid-template-columns: 60px minmax(0, 1fr); gap: 8px; }
+  pre { padding: 12px; }
+  .diagram-comparison { grid-template-columns: minmax(0,1fr); }
+  .diagram-comparison > section { padding: 12px 0; border: 0; }
+}
+</style></head><body><main><div class="eyebrow">COMET / 变更说明</div><h1>列表卡片新增状态徽章（報名中 jade／即將滿額 amber／已滿 coral）与剩餘名額文本；阈值 reg&gt;=cap 已满、&gt;=80% 即将满额；仅展示层+badge query 字段，不改业务规则。</h1><div class="meta"><p>比较范围 · baseRef b6ee035（main 合并提交）→ 当前工作区；仅 list-card-badge 相关实现与产物。</p><p>生成时间 · 2026-12-30T08:30:38.203Z</p></div><article><header><span class="number">01</span><h2>badge 服务端计算</h2></header><div class="comparison"><section><h3>原来</h3><p>/api/services 无 badge 字段</p></section><section class="after"><h3>现在</h3><p>badge_for(reg,cap) 三档阈值；service_to_dict 增 badge</p></section></div><p class="reason"><strong>原因</strong> 阈值逻辑单一入口，pytest 可断言</p><details><summary>查看文件和关键代码 <span class="count">1</span></summary><div class="file" id="walkthrough-file-0-0"><div class="file-heading"><span class="tag">修改</span><code>booking/routes.py</code></div><pre><code>def badge_for(reg, cap):
+    if reg &gt;= cap: return &quot;full&quot;
+    if cap &gt; 0 and reg / cap &gt;= 0.8: return &quot;almost_full&quot;
+    return &quot;open&quot;</code></pre></div></details></article><article><header><span class="number">02</span><h2>卡片徽章与剩餘渲染</h2></header><div class="comparison"><section><h3>原来</h3><p>卡片仅类型徽章+进度条+剩餘数字</p></section><section class="after"><h3>现在</h3><p>右上 .badge-state 三态徽章（已滿/即將滿額/報名中）+ 剩餘 N</p></section></div><p class="reason"><strong>原因</strong> 一眼区分状态，复刻原型 badge-state 位置</p><details><summary>查看文件和关键代码 <span class="count">2</span></summary><div class="file" id="walkthrough-file-1-0"><div class="file-heading"><span class="tag">修改</span><code>static/js/main.js</code></div><pre><code>&lt;span class=&quot;badge-state ${BADGE[s.badge][1]}&quot;&gt;${BADGE[s.badge][0]}&lt;/span&gt;</code></pre></div><div class="file" id="walkthrough-file-1-1"><div class="file-heading"><span class="tag">修改</span><code>static/css/style.css</code></div><pre><code>.badge-state.open{background:var(--jade)} .badge-state.almost{background:var(--amber)} .badge-state.full{background:var(--coral)}</code></pre></div></details></article><article><header><span class="number">03</span><h2>展示断言测试</h2></header><div class="comparison"><section><h3>原来</h3><p>8 用例</p></section><section class="after"><h3>现在</h3><p>9 用例：badge 三档+0.8 边界+剩餘=cap−reg</p></section></div><p class="reason"><strong>原因</strong> 验收要求 pytest 绿+展示断言</p><details><summary>查看文件和关键代码 <span class="count">1</span></summary><div class="file" id="walkthrough-file-2-0"><div class="file-heading"><span class="tag">修改</span><code>tests/test_api.py</code></div><pre><code>assert badge_for(80, 100) == &quot;almost_full&quot;; assert badge_for(100, 100) == &quot;full&quot;</code></pre></div></details></article><footer><h2>实际验证</h2><div class="check"><span class="status passed">通过</span><div><strong>Builder 自检 pytest</strong><p>9 passed（最终复跑）</p></div></div><div class="check"><span class="status passed">通过</span><div><strong>Runtime 检查</strong><p>guard verify ALL CHECKS PASSED；tasks 4/4</p></div></div><div class="check"><span class="status passed">通过</span><div><strong>浏览器抽查</strong><p>6/6 徽章文本/颜色与 API 一致，剩餘数值正确，控制台无错误；badge_list.png</p></div></div><div class="check"><span class="status not-run">未执行</span><div><strong>独立审查</strong><p>tweak 预设 review_mode=off，原因记录于验证报告</p></div></div></footer></main><template id="walkthrough-data">eyJzdW1tYXJ5Ijoi5YiX6KGo5Y2h54mH5paw5aKe54q25oCB5b6956ug77yI5aCx5ZCN5LitIGphZGXvvI/ljbPlsIfmu7/poY0gYW1iZXLvvI/lt7Lmu78gY29yYWzvvInkuI7lianppJjlkI3poY3mlofmnKzvvJvpmIjlgLwgcmVnPj1jYXAg5bey5ruh44CBPj04MCUg5Y2z5bCG5ruh6aKd77yb5LuF5bGV56S65bGCK2JhZGdlIHF1ZXJ5IOWtl+aute+8jOS4jeaUueS4muWKoeinhOWImeOAgiIsInNjb3BlIjoiYmFzZVJlZiBiNmVlMDM177yIbWFpbiDlkIjlubbmj5DkuqTvvInihpIg5b2T5YmN5bel5L2c5Yy677yb5LuFIGxpc3QtY2FyZC1iYWRnZSDnm7jlhbPlrp7njrDkuI7kuqfnianjgIIiLCJjaGFuZ2VzIjpbeyJ0aXRsZSI6ImJhZGdlIOacjeWKoeerr+iuoeeulyIsImJlZm9yZSI6Ii9hcGkvc2VydmljZXMg5pegIGJhZGdlIOWtl+autSIsImFmdGVyIjoiYmFkZ2VfZm9yKHJlZyxjYXApIOS4ieaho+mYiOWAvO+8m3NlcnZpY2VfdG9fZGljdCDlop4gYmFkZ2UiLCJyZWFzb24iOiLpmIjlgLzpgLvovpHljZXkuIDlhaXlj6PvvIxweXRlc3Qg5Y+v5pat6KiAIiwiZmlsZXMiOlt7InBhdGgiOiJib29raW5nL3JvdXRlcy5weSIsImtpbmQiOiJtb2RpZmllZCIsImNvZGUiOiJkZWYgYmFkZ2VfZm9yKHJlZywgY2FwKTpcbiAgICBpZiByZWcgPj0gY2FwOiByZXR1cm4gXCJmdWxsXCJcbiAgICBpZiBjYXAgPiAwIGFuZCByZWcgLyBjYXAgPj0gMC44OiByZXR1cm4gXCJhbG1vc3RfZnVsbFwiXG4gICAgcmV0dXJuIFwib3BlblwiIn1dfSx7InRpdGxlIjoi5Y2h54mH5b6956ug5LiO5Ymp6aSY5riy5p+TIiwiYmVmb3JlIjoi5Y2h54mH5LuF57G75Z6L5b6956ugK+i/m+W6puadoSvlianppJjmlbDlrZciLCJhZnRlciI6IuWPs+S4iiAuYmFkZ2Utc3RhdGUg5LiJ5oCB5b6956ug77yI5bey5ru/L+WNs+Wwh+a7v+mhjS/loLHlkI3kuK3vvIkrIOWJqemkmCBOIiwicmVhc29uIjoi5LiA55y85Yy65YiG54q25oCB77yM5aSN5Yi75Y6f5Z6LIGJhZGdlLXN0YXRlIOS9jee9riIsImZpbGVzIjpbeyJwYXRoIjoic3RhdGljL2pzL21haW4uanMiLCJraW5kIjoibW9kaWZpZWQiLCJjb2RlIjoiPHNwYW4gY2xhc3M9XCJiYWRnZS1zdGF0ZSAke0JBREdFW3MuYmFkZ2VdWzFdfVwiPiR7QkFER0Vbcy5iYWRnZV1bMF19PC9zcGFuPiJ9LHsicGF0aCI6InN0YXRpYy9jc3Mvc3R5bGUuY3NzIiwia2luZCI6Im1vZGlmaWVkIiwiY29kZSI6Ii5iYWRnZS1zdGF0ZS5vcGVue2JhY2tncm91bmQ6dmFyKC0tamFkZSl9IC5iYWRnZS1zdGF0ZS5hbG1vc3R7YmFja2dyb3VuZDp2YXIoLS1hbWJlcil9IC5iYWRnZS1zdGF0ZS5mdWxse2JhY2tncm91bmQ6dmFyKC0tY29yYWwpfSJ9XX0seyJ0aXRsZSI6IuWxleekuuaWreiogOa1i+ivlSIsImJlZm9yZSI6Ijgg55So5L6LIiwiYWZ0ZXIiOiI5IOeUqOS+i++8mmJhZGdlIOS4ieahoyswLjgg6L6555WMK+WJqemkmD1jYXDiiJJyZWciLCJyZWFzb24iOiLpqozmlLbopoHmsYIgcHl0ZXN0IOe7vyvlsZXnpLrmlq3oqIAiLCJmaWxlcyI6W3sicGF0aCI6InRlc3RzL3Rlc3RfYXBpLnB5Iiwia2luZCI6Im1vZGlmaWVkIiwiY29kZSI6ImFzc2VydCBiYWRnZV9mb3IoODAsIDEwMCkgPT0gXCJhbG1vc3RfZnVsbFwiOyBhc3NlcnQgYmFkZ2VfZm9yKDEwMCwgMTAwKSA9PSBcImZ1bGxcIiJ9XX1dLCJ2ZXJpZmljYXRpb24iOlt7ImxhYmVsIjoiQnVpbGRlciDoh6rmo4AgcHl0ZXN0Iiwic3RhdHVzIjoicGFzc2VkIiwiZGV0YWlsIjoiOSBwYXNzZWTvvIjmnIDnu4jlpI3ot5HvvIkifSx7ImxhYmVsIjoiUnVudGltZSDmo4Dmn6UiLCJzdGF0dXMiOiJwYXNzZWQiLCJkZXRhaWwiOiJndWFyZCB2ZXJpZnkgQUxMIENIRUNLUyBQQVNTRUTvvJt0YXNrcyA0LzQifSx7ImxhYmVsIjoi5rWP6KeI5Zmo5oq95p+lIiwic3RhdHVzIjoicGFzc2VkIiwiZGV0YWlsIjoiNi82IOW+veeroOaWh+acrC/popzoibLkuI4gQVBJIOS4gOiHtO+8jOWJqemkmOaVsOWAvOato+ehru+8jOaOp+WItuWPsOaXoOmUmeivr++8m2JhZGdlX2xpc3QucG5nIn0seyJsYWJlbCI6IueLrOeri+WuoeafpSIsInN0YXR1cyI6Im5vdC1ydW4iLCJkZXRhaWwiOiJ0d2VhayDpooTorr4gcmV2aWV3X21vZGU9b2Zm77yM5Y6f5Zug6K6w5b2V5LqO6aqM6K+B5oql5ZGKIn1dfQ==</template></body></html>

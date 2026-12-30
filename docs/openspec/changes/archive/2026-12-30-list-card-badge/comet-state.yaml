@@ -1,0 +1,1272 @@
+# comet-execution: managed-run
+change_id: fceb65a5-0449-422e-b4dc-28ca8b9cce6c
+workflow: tweak
+language: zh-CN
+phase: archive
+context_compression: off
+build_mode: direct
+build_pause: null
+subagent_dispatch: null
+tdd_mode: direct
+review_mode: off
+isolation: current
+verify_mode: light
+auto_transition: true
+base_ref: b6ee035b89336411f08eacfc2babd06c98ac95af
+design_doc: null
+plan: null
+verify_result: pass
+verify_failures: 0
+verification_report: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+branch_status: pending
+created_at: 2026-12-30
+verified_at: 2026-12-30
+archive_confirmation: confirmed
+archived: true
+bound_branch: tweak/list-card-badge
+run_checkpoint:
+  schema: comet.workflow-run-checkpoint.v1
+  hash: 63a57fe7eccf970daec0baa50b7131f97cebb929f71f552242963f096a4ce744
+  run:
+    protocolVersion: 1
+    schemaVersion: 1
+    runId: list-card-badge
+    revision: 1
+    workflow:
+      id: comet-classic-tweak
+      version: "2"
+      hash: 518d3e8e12eb39899775cb7d2ddcc7ddeba10cb1f1d43cff7b03f2ca61a70c65
+    definitionHashes:
+      '["comet-classic-tweak","2"]': 518d3e8e12eb39899775cb7d2ddcc7ddeba10cb1f1d43cff7b03f2ca61a70c65
+    initialStateHash: 8653b4dfef94eec2e17c4bf3a45a820beda1eaa46ebe604a533ffb1805d9e00d
+    input:
+      change: list-card-badge
+      changeDir: docs/openspec/changes/list-card-badge
+      workspaceBaseline:
+        ref: e6590428-6085-4660-a18d-d7b6b9a4088e
+    state:
+      archiveConfirmation: confirmed
+      archived: true
+      autoTransition: true
+      baseRef: b6ee035b89336411f08eacfc2babd06c98ac95af
+      boundBranch: tweak/list-card-badge
+      branchStatus: pending
+      buildMode: direct
+      buildPause: null
+      checkEpoch: 5
+      classicMigration: null
+      classicProfile: null
+      contextCompression: off
+      createdAt: 2026-12-30
+      designDoc: null
+      directOverride: null
+      handoffContext: null
+      handoffHash: null
+      isolation: current
+      language: zh-CN
+      phase: archive
+      plan: null
+      reviewMode: off
+      subagentDispatch: null
+      tddMode: direct
+      verificationReport: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+      verifiedAt: 2026-12-30
+      verifyFailures: 0
+      verifyMode: light
+      verifyResult: pass
+      workflow: tweak
+    status: running
+    sequence: 10
+    actions:
+      - attempt: 1
+        claim:
+          executorId: comet-classic-guard
+          token: portable-bb936308c0143a14bb538e4c274999a7295a3d0fa74d04069fecf05c835db98f
+        executionOrigin:
+          workflow:
+            hash: 518d3e8e12eb39899775cb7d2ddcc7ddeba10cb1f1d43cff7b03f2ca61a70c65
+            id: comet-classic-tweak
+            version: "2"
+        id: list-card-badge:1
+        input:
+          input:
+            change: list-card-badge
+            changeDir: docs/openspec/changes/list-card-badge
+            workspaceBaseline:
+              ref: e6590428-6085-4660-a18d-d7b6b9a4088e
+          outputs: {}
+        inputHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+        outcome:
+          actionId: list-card-badge:1
+          attempt: 1
+          claimToken: portable-bb936308c0143a14bb538e4c274999a7295a3d0fa74d04069fecf05c835db98f
+          inputHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+          outcomeId: 7a06f992-56aa-4ccf-9da8-ff6e3e1d014e
+          output:
+            event: open-complete
+            requirementsEvidence:
+              ref: docs/openspec/changes/list-card-badge
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: 052748bc750eaa6745a6ad61119359f0b01a61872bc9b135563cbe199eb34ecc
+            outcomeId: 7a06f992-56aa-4ccf-9da8-ff6e3e1d014e
+        reconciliations: []
+        ref: comet-tweak
+        requiredCapabilities: []
+        retry: manual
+        runId: list-card-badge
+        status: succeeded
+        stepId: tweak.open
+        type: invoke_skill
+      - attempt: 1
+        claim:
+          executorId: comet-classic-state
+          sessionId: qoder-s1
+          token: portable-16372c30941e9fcf987f9723a93b05fa294a5498f7e5723b8a4b62abe566f6fc
+        executionOrigin:
+          workflow:
+            hash: 518d3e8e12eb39899775cb7d2ddcc7ddeba10cb1f1d43cff7b03f2ca61a70c65
+            id: comet-classic-tweak
+            version: "2"
+        id: list-card-badge:3
+        input:
+          input:
+            change: list-card-badge
+            changeDir: docs/openspec/changes/list-card-badge
+            workspaceBaseline:
+              ref: e6590428-6085-4660-a18d-d7b6b9a4088e
+          outputs:
+            tweak.open:
+              event: open-complete
+              requirementsEvidence:
+                ref: docs/openspec/changes/list-card-badge
+            tweak.open.evidence:
+              contentHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+              ref: docs/openspec/changes/list-card-badge
+        inputHash: 2ee7b5d09f2f24288db6bf66a64ddf18428a12aadf471887def80796514da9d4
+        outcome:
+          actionId: list-card-badge:3
+          attempt: 1
+          claimToken: portable-16372c30941e9fcf987f9723a93b05fa294a5498f7e5723b8a4b62abe566f6fc
+          inputHash: 2ee7b5d09f2f24288db6bf66a64ddf18428a12aadf471887def80796514da9d4
+          outcomeId: 0cc55662-e3f4-4e44-a98c-9f2ab4f19346
+          output:
+            checks:
+              - name: pytest (tests/)
+                note: 9 passed：既有 8 + 展示断言（badge 三档阈值含 0.8 边界 + 剩餘=cap−reg）
+                result: passed
+              - name: 浏览器徽章抽查
+                note: 6/6 卡片徽章文本/颜色与 API badge 一致（已滿 coral/即將滿額 amber/報名中 jade），剩餘
+                  N=cap−reg，控制台无错误；badge_list.png
+                result: passed
+              - name: app.py 5001 运行
+                note: 清理旧占端口进程后单一新服务运行，/api/services 含 badge 字段
+                result: passed
+            event: build-complete
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: 0557ae98896c5328870378577aac35db6c3d527a7c64410921c8c0af3cce4e2c
+            outcomeId: 0cc55662-e3f4-4e44-a98c-9f2ab4f19346
+        reconciliations: []
+        ref: comet-build
+        requiredCapabilities: []
+        retry: manual
+        runId: list-card-badge
+        status: succeeded
+        stepId: tweak.build.execute
+        type: invoke_skill
+      - attempt: 1
+        claim:
+          executorId: comet-classic-guard
+          token: portable-5772956d7649ccfcc8bd8a4cf14ac0c42154188cc8f089e74e4c9765aecd17af
+        executionOrigin:
+          workflow:
+            hash: 518d3e8e12eb39899775cb7d2ddcc7ddeba10cb1f1d43cff7b03f2ca61a70c65
+            id: comet-classic-tweak
+            version: "2"
+        id: list-card-badge:4
+        input:
+          input:
+            change: list-card-badge
+            changeDir: docs/openspec/changes/list-card-badge
+            workspaceBaseline:
+              ref: e6590428-6085-4660-a18d-d7b6b9a4088e
+          outputs:
+            tweak.build.execute:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed：既有 8 + 展示断言（badge 三档阈值含 0.8 边界 + 剩餘=cap−reg）
+                  result: passed
+                - name: 浏览器徽章抽查
+                  note: 6/6 卡片徽章文本/颜色与 API badge 一致（已滿 coral/即將滿額 amber/報名中 jade），剩餘
+                    N=cap−reg，控制台无错误；badge_list.png
+                  result: passed
+                - name: app.py 5001 运行
+                  note: 清理旧占端口进程后单一新服务运行，/api/services 含 badge 字段
+                  result: passed
+              event: build-complete
+            tweak.open:
+              event: open-complete
+              requirementsEvidence:
+                ref: docs/openspec/changes/list-card-badge
+            tweak.open.evidence:
+              contentHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+              ref: docs/openspec/changes/list-card-badge
+        inputHash: 837702cd2f0cbac7a1012b1a518a454ee483c668ff6e5ff82d61cdfda65c3507
+        outcome:
+          actionId: list-card-badge:4
+          attempt: 1
+          claimToken: portable-5772956d7649ccfcc8bd8a4cf14ac0c42154188cc8f089e74e4c9765aecd17af
+          inputHash: 837702cd2f0cbac7a1012b1a518a454ee483c668ff6e5ff82d61cdfda65c3507
+          outcomeId: 6f12b85b-9685-401e-9345-2e6b15b0e25b
+          output:
+            checks:
+              - name: pytest (tests/)
+                note: 9 passed（最终复跑）：既有 8 + 展示断言三档阈值含边界
+                result: passed
+              - name: 浏览器徽章/剩餘抽查
+                note: 6/6 PASS，控制台无错误；badge_list.png
+                result: passed
+              - name: delta spec 一致性
+                note: service-catalog 2 需求 4 场景与实现一致
+                result: passed
+              - name: 独立审查
+                note: tweak 预设 review_mode=off，跳过原因记录于报告
+                result: not-run
+            event: verification-ready
+            verificationReport: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: ef23f1dfc8e1272b4c59954a5747655f9ad55067cbfc80610d650d22ea40b769
+            outcomeId: 6f12b85b-9685-401e-9345-2e6b15b0e25b
+        reconciliations: []
+        ref: comet-verify
+        requiredCapabilities: []
+        retry: manual
+        runId: list-card-badge
+        status: succeeded
+        stepId: tweak.verify.run
+        type: invoke_skill
+      - attempt: 1
+        claim:
+          executorId: comet-classic-state
+          token: portable-ccb51ebf16b7f28ae0133515ae441d61cabad955b9c12224566e6dba921610f0
+        executionOrigin:
+          workflow:
+            hash: 518d3e8e12eb39899775cb7d2ddcc7ddeba10cb1f1d43cff7b03f2ca61a70c65
+            id: comet-classic-tweak
+            version: "2"
+        id: list-card-badge:6
+        input:
+          input:
+            change: list-card-badge
+            changeDir: docs/openspec/changes/list-card-badge
+            workspaceBaseline:
+              ref: e6590428-6085-4660-a18d-d7b6b9a4088e
+          outputs:
+            tweak.build.execute:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed：既有 8 + 展示断言（badge 三档阈值含 0.8 边界 + 剩餘=cap−reg）
+                  result: passed
+                - name: 浏览器徽章抽查
+                  note: 6/6 卡片徽章文本/颜色与 API badge 一致（已滿 coral/即將滿額 amber/報名中 jade），剩餘
+                    N=cap−reg，控制台无错误；badge_list.png
+                  result: passed
+                - name: app.py 5001 运行
+                  note: 清理旧占端口进程后单一新服务运行，/api/services 含 badge 字段
+                  result: passed
+              event: build-complete
+            tweak.open:
+              event: open-complete
+              requirementsEvidence:
+                ref: docs/openspec/changes/list-card-badge
+            tweak.open.evidence:
+              contentHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+              ref: docs/openspec/changes/list-card-badge
+            tweak.verify.report.evidence:
+              contentHash: 837702cd2f0cbac7a1012b1a518a454ee483c668ff6e5ff82d61cdfda65c3507
+              ref: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+            tweak.verify.run:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed（最终复跑）：既有 8 + 展示断言三档阈值含边界
+                  result: passed
+                - name: 浏览器徽章/剩餘抽查
+                  note: 6/6 PASS，控制台无错误；badge_list.png
+                  result: passed
+                - name: delta spec 一致性
+                  note: service-catalog 2 需求 4 场景与实现一致
+                  result: passed
+                - name: 独立审查
+                  note: tweak 预设 review_mode=off，跳过原因记录于报告
+                  result: not-run
+              event: verification-ready
+              verificationReport: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+        inputHash: afb66e35a2c180339b3ac8e3e2b5bab1956a2ec191565a0fb7534019dd6a45c0
+        outcome:
+          actionId: list-card-badge:6
+          attempt: 1
+          claimToken: portable-ccb51ebf16b7f28ae0133515ae441d61cabad955b9c12224566e6dba921610f0
+          inputHash: afb66e35a2c180339b3ac8e3e2b5bab1956a2ec191565a0fb7534019dd6a45c0
+          outcomeId: f266c2a7-d2b6-4273-8885-38525af7670c
+          output:
+            summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+              specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+              tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以 main 为 base
+            targetBranch: tweak/list-card-badge
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: 7f4c5ed5447a3748ab82db530f668d8f21aaf18c50fd11ac1b4b642b6a86fcc4
+            outcomeId: f266c2a7-d2b6-4273-8885-38525af7670c
+        reconciliations: []
+        ref: comet-archive
+        requiredCapabilities: []
+        retry: manual
+        runId: list-card-badge
+        status: succeeded
+        stepId: tweak.archive.prepare
+        type: invoke_skill
+      - attempt: 1
+        claim:
+          executorId: comet-classic-archive-preflight
+          token: portable-f152153e3f2620eb7bce0952a91fd8014187ebae215f0e1439f076913f9c0e71
+        executionOrigin:
+          workflow:
+            hash: 518d3e8e12eb39899775cb7d2ddcc7ddeba10cb1f1d43cff7b03f2ca61a70c65
+            id: comet-classic-tweak
+            version: "2"
+        id: list-card-badge:8
+        input:
+          input:
+            change: list-card-badge
+            changeDir: docs/openspec/changes/list-card-badge
+            workspaceBaseline:
+              ref: e6590428-6085-4660-a18d-d7b6b9a4088e
+          outputs:
+            tweak.archive.confirm:
+              choice: local
+              proposal:
+                input:
+                  change: list-card-badge
+                  changeDir: docs/openspec/changes/list-card-badge
+                  workspaceBaseline:
+                    ref: e6590428-6085-4660-a18d-d7b6b9a4088e
+                outputs:
+                  tweak.archive.prepare:
+                    summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+                      specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+                      tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以
+                      main 为 base
+                    targetBranch: tweak/list-card-badge
+            tweak.archive.prepare:
+              summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+                specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+                tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以 main 为
+                base
+              targetBranch: tweak/list-card-badge
+            tweak.build.execute:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed：既有 8 + 展示断言（badge 三档阈值含 0.8 边界 + 剩餘=cap−reg）
+                  result: passed
+                - name: 浏览器徽章抽查
+                  note: 6/6 卡片徽章文本/颜色与 API badge 一致（已滿 coral/即將滿額 amber/報名中 jade），剩餘
+                    N=cap−reg，控制台无错误；badge_list.png
+                  result: passed
+                - name: app.py 5001 运行
+                  note: 清理旧占端口进程后单一新服务运行，/api/services 含 badge 字段
+                  result: passed
+              event: build-complete
+            tweak.open:
+              event: open-complete
+              requirementsEvidence:
+                ref: docs/openspec/changes/list-card-badge
+            tweak.open.evidence:
+              contentHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+              ref: docs/openspec/changes/list-card-badge
+            tweak.verify.report.evidence:
+              contentHash: 837702cd2f0cbac7a1012b1a518a454ee483c668ff6e5ff82d61cdfda65c3507
+              ref: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+            tweak.verify.run:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed（最终复跑）：既有 8 + 展示断言三档阈值含边界
+                  result: passed
+                - name: 浏览器徽章/剩餘抽查
+                  note: 6/6 PASS，控制台无错误；badge_list.png
+                  result: passed
+                - name: delta spec 一致性
+                  note: service-catalog 2 需求 4 场景与实现一致
+                  result: passed
+                - name: 独立审查
+                  note: tweak 预设 review_mode=off，跳过原因记录于报告
+                  result: not-run
+              event: verification-ready
+              verificationReport: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+        inputHash: 79cd6af2dc7c6ec27f9cccb88f92547a706e820a29c73089d220d4e08736967b
+        outcome:
+          actionId: list-card-badge:8
+          attempt: 1
+          claimToken: portable-f152153e3f2620eb7bce0952a91fd8014187ebae215f0e1439f076913f9c0e71
+          inputHash: 79cd6af2dc7c6ec27f9cccb88f92547a706e820a29c73089d220d4e08736967b
+          outcomeId: c2731024-8bd5-4836-a23c-2ca57ce90b85
+          output:
+            baseCommit: b6ee035b89336411f08eacfc2babd06c98ac95af
+            deliveryAction: local
+            deliveryPaths:
+              - badge_list.png
+              - badge_list_initial.png
+              - booking/routes.py
+              - static/css/style.css
+              - static/js/main.js
+              - tests/test_api.py
+            targetBranch: tweak/list-card-badge
+            verifiedBranch: tweak/list-card-badge
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: e7cb066049a0ef55f7a61a93f0d5cd9731ffdb240ebd28b0de868649dfbafac7
+            outcomeId: c2731024-8bd5-4836-a23c-2ca57ce90b85
+        reconciliations: []
+        ref: classic-archive-preflight
+        requiredCapabilities: []
+        retry: manual
+        runId: list-card-badge
+        status: succeeded
+        stepId: tweak.archive.preflight
+        type: call_tool
+      - attempt: 1
+        claim:
+          executorId: comet-classic-archive
+          token: portable-deae16ab8f3d25cf907f4810846826fa96babc01eec482ca83ead447195c18da
+        executionOrigin:
+          workflow:
+            hash: 518d3e8e12eb39899775cb7d2ddcc7ddeba10cb1f1d43cff7b03f2ca61a70c65
+            id: comet-classic-tweak
+            version: "2"
+        id: list-card-badge:9
+        input:
+          input:
+            change: list-card-badge
+            changeDir: docs/openspec/changes/list-card-badge
+            workspaceBaseline:
+              ref: e6590428-6085-4660-a18d-d7b6b9a4088e
+          outputs:
+            tweak.archive.confirm:
+              choice: local
+              proposal:
+                input:
+                  change: list-card-badge
+                  changeDir: docs/openspec/changes/list-card-badge
+                  workspaceBaseline:
+                    ref: e6590428-6085-4660-a18d-d7b6b9a4088e
+                outputs:
+                  tweak.archive.prepare:
+                    summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+                      specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+                      tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以
+                      main 为 base
+                    targetBranch: tweak/list-card-badge
+            tweak.archive.preflight:
+              baseCommit: b6ee035b89336411f08eacfc2babd06c98ac95af
+              deliveryAction: local
+              deliveryPaths:
+                - badge_list.png
+                - badge_list_initial.png
+                - booking/routes.py
+                - static/css/style.css
+                - static/js/main.js
+                - tests/test_api.py
+              targetBranch: tweak/list-card-badge
+              verifiedBranch: tweak/list-card-badge
+            tweak.archive.prepare:
+              summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+                specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+                tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以 main 为
+                base
+              targetBranch: tweak/list-card-badge
+            tweak.build.execute:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed：既有 8 + 展示断言（badge 三档阈值含 0.8 边界 + 剩餘=cap−reg）
+                  result: passed
+                - name: 浏览器徽章抽查
+                  note: 6/6 卡片徽章文本/颜色与 API badge 一致（已滿 coral/即將滿額 amber/報名中 jade），剩餘
+                    N=cap−reg，控制台无错误；badge_list.png
+                  result: passed
+                - name: app.py 5001 运行
+                  note: 清理旧占端口进程后单一新服务运行，/api/services 含 badge 字段
+                  result: passed
+              event: build-complete
+            tweak.open:
+              event: open-complete
+              requirementsEvidence:
+                ref: docs/openspec/changes/list-card-badge
+            tweak.open.evidence:
+              contentHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+              ref: docs/openspec/changes/list-card-badge
+            tweak.verify.report.evidence:
+              contentHash: 837702cd2f0cbac7a1012b1a518a454ee483c668ff6e5ff82d61cdfda65c3507
+              ref: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+            tweak.verify.run:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed（最终复跑）：既有 8 + 展示断言三档阈值含边界
+                  result: passed
+                - name: 浏览器徽章/剩餘抽查
+                  note: 6/6 PASS，控制台无错误；badge_list.png
+                  result: passed
+                - name: delta spec 一致性
+                  note: service-catalog 2 需求 4 场景与实现一致
+                  result: passed
+                - name: 独立审查
+                  note: tweak 预设 review_mode=off，跳过原因记录于报告
+                  result: not-run
+              event: verification-ready
+              verificationReport: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+        inputHash: 1446171d333f9b13e5c3272097afc76707769724f17a760d379184203ab4cab6
+        outcome:
+          actionId: list-card-badge:9
+          artifacts: []
+          attempt: 1
+          claimToken: portable-deae16ab8f3d25cf907f4810846826fa96babc01eec482ca83ead447195c18da
+          inputHash: 1446171d333f9b13e5c3272097afc76707769724f17a760d379184203ab4cab6
+          outcomeId: 314f3ff4-f5cc-44d6-bc6a-9fbc516e4d07
+          output:
+            archiveDirectory: docs/openspec/changes/archive/2026-12-30-list-card-badge
+          status: succeeded
+        protocolVersion: 1
+        receipts:
+          - hash: 57b628a46334937d7f6b8dd1560f9cb62d76ffa357b9bd4887961a8f8f64d19e
+            outcomeId: 314f3ff4-f5cc-44d6-bc6a-9fbc516e4d07
+        reconciliations: []
+        ref: classic-archive
+        requiredCapabilities: []
+        retry: manual
+        runId: list-card-badge
+        status: succeeded
+        stepId: tweak.archive.execute
+        type: call_tool
+      - attempt: 1
+        id: list-card-badge:10
+        input:
+          input:
+            change: list-card-badge
+            changeDir: docs/openspec/changes/list-card-badge
+            workspaceBaseline:
+              ref: e6590428-6085-4660-a18d-d7b6b9a4088e
+          outputs:
+            tweak.archive.confirm:
+              choice: local
+              proposal:
+                input:
+                  change: list-card-badge
+                  changeDir: docs/openspec/changes/list-card-badge
+                  workspaceBaseline:
+                    ref: e6590428-6085-4660-a18d-d7b6b9a4088e
+                outputs:
+                  tweak.archive.prepare:
+                    summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+                      specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+                      tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以
+                      main 为 base
+                    targetBranch: tweak/list-card-badge
+            tweak.archive.execute:
+              archiveDirectory: docs/openspec/changes/archive/2026-12-30-list-card-badge
+            tweak.archive.preflight:
+              baseCommit: b6ee035b89336411f08eacfc2babd06c98ac95af
+              deliveryAction: local
+              deliveryPaths:
+                - badge_list.png
+                - badge_list_initial.png
+                - booking/routes.py
+                - static/css/style.css
+                - static/js/main.js
+                - tests/test_api.py
+              targetBranch: tweak/list-card-badge
+              verifiedBranch: tweak/list-card-badge
+            tweak.archive.prepare:
+              summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+                specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+                tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以 main 为
+                base
+              targetBranch: tweak/list-card-badge
+            tweak.build.execute:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed：既有 8 + 展示断言（badge 三档阈值含 0.8 边界 + 剩餘=cap−reg）
+                  result: passed
+                - name: 浏览器徽章抽查
+                  note: 6/6 卡片徽章文本/颜色与 API badge 一致（已滿 coral/即將滿額 amber/報名中 jade），剩餘
+                    N=cap−reg，控制台无错误；badge_list.png
+                  result: passed
+                - name: app.py 5001 运行
+                  note: 清理旧占端口进程后单一新服务运行，/api/services 含 badge 字段
+                  result: passed
+              event: build-complete
+            tweak.open:
+              event: open-complete
+              requirementsEvidence:
+                ref: docs/openspec/changes/list-card-badge
+            tweak.open.evidence:
+              contentHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+              ref: docs/openspec/changes/list-card-badge
+            tweak.verify.report.evidence:
+              contentHash: 837702cd2f0cbac7a1012b1a518a454ee483c668ff6e5ff82d61cdfda65c3507
+              ref: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+            tweak.verify.run:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed（最终复跑）：既有 8 + 展示断言三档阈值含边界
+                  result: passed
+                - name: 浏览器徽章/剩餘抽查
+                  note: 6/6 PASS，控制台无错误；badge_list.png
+                  result: passed
+                - name: delta spec 一致性
+                  note: service-catalog 2 需求 4 场景与实现一致
+                  result: passed
+                - name: 独立审查
+                  note: tweak 预设 review_mode=off，跳过原因记录于报告
+                  result: not-run
+              event: verification-ready
+              verificationReport: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+        inputHash: 5b363a515a3bd731aeda076a4f015c388fdb9f959dcec872bb5c1dded66065b3
+        protocolVersion: 1
+        receipts: []
+        reconciliations: []
+        ref: comet-archive
+        requiredCapabilities: []
+        retry: manual
+        runId: list-card-badge
+        status: pending
+        stepId: tweak.archive.deliver
+        type: invoke_skill
+    actionContexts:
+      list-card-badge:1:
+        results: {}
+        sequence: 1
+      list-card-badge:10:
+        results:
+          tweak.archive.confirm:
+            sequence: 7
+            value:
+              choice: local
+              proposal:
+                input:
+                  change: list-card-badge
+                  changeDir: docs/openspec/changes/list-card-badge
+                  workspaceBaseline:
+                    ref: e6590428-6085-4660-a18d-d7b6b9a4088e
+                outputs:
+                  tweak.archive.prepare:
+                    summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+                      specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+                      tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以
+                      main 为 base
+                    targetBranch: tweak/list-card-badge
+          tweak.archive.execute:
+            sequence: 9
+            value:
+              archiveDirectory: docs/openspec/changes/archive/2026-12-30-list-card-badge
+          tweak.archive.preflight:
+            sequence: 8
+            value:
+              baseCommit: b6ee035b89336411f08eacfc2babd06c98ac95af
+              deliveryAction: local
+              deliveryPaths:
+                - badge_list.png
+                - badge_list_initial.png
+                - booking/routes.py
+                - static/css/style.css
+                - static/js/main.js
+                - tests/test_api.py
+              targetBranch: tweak/list-card-badge
+              verifiedBranch: tweak/list-card-badge
+          tweak.archive.prepare:
+            sequence: 6
+            value:
+              summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+                specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+                tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以 main 为
+                base
+              targetBranch: tweak/list-card-badge
+          tweak.build.execute:
+            sequence: 3
+            value:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed：既有 8 + 展示断言（badge 三档阈值含 0.8 边界 + 剩餘=cap−reg）
+                  result: passed
+                - name: 浏览器徽章抽查
+                  note: 6/6 卡片徽章文本/颜色与 API badge 一致（已滿 coral/即將滿額 amber/報名中 jade），剩餘
+                    N=cap−reg，控制台无错误；badge_list.png
+                  result: passed
+                - name: app.py 5001 运行
+                  note: 清理旧占端口进程后单一新服务运行，/api/services 含 badge 字段
+                  result: passed
+              event: build-complete
+          tweak.open:
+            sequence: 1
+            value:
+              event: open-complete
+              requirementsEvidence:
+                ref: docs/openspec/changes/list-card-badge
+          tweak.open.evidence:
+            sequence: 2
+            value:
+              contentHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+              ref: docs/openspec/changes/list-card-badge
+          tweak.verify.report.evidence:
+            sequence: 5
+            value:
+              contentHash: 837702cd2f0cbac7a1012b1a518a454ee483c668ff6e5ff82d61cdfda65c3507
+              ref: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+          tweak.verify.run:
+            sequence: 4
+            value:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed（最终复跑）：既有 8 + 展示断言三档阈值含边界
+                  result: passed
+                - name: 浏览器徽章/剩餘抽查
+                  note: 6/6 PASS，控制台无错误；badge_list.png
+                  result: passed
+                - name: delta spec 一致性
+                  note: service-catalog 2 需求 4 场景与实现一致
+                  result: passed
+                - name: 独立审查
+                  note: tweak 预设 review_mode=off，跳过原因记录于报告
+                  result: not-run
+              event: verification-ready
+              verificationReport: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+        sequence: 10
+      list-card-badge:3:
+        results:
+          tweak.open:
+            sequence: 1
+            value:
+              event: open-complete
+              requirementsEvidence:
+                ref: docs/openspec/changes/list-card-badge
+          tweak.open.evidence:
+            sequence: 2
+            value:
+              contentHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+              ref: docs/openspec/changes/list-card-badge
+        sequence: 3
+      list-card-badge:4:
+        results:
+          tweak.build.execute:
+            sequence: 3
+            value:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed：既有 8 + 展示断言（badge 三档阈值含 0.8 边界 + 剩餘=cap−reg）
+                  result: passed
+                - name: 浏览器徽章抽查
+                  note: 6/6 卡片徽章文本/颜色与 API badge 一致（已滿 coral/即將滿額 amber/報名中 jade），剩餘
+                    N=cap−reg，控制台无错误；badge_list.png
+                  result: passed
+                - name: app.py 5001 运行
+                  note: 清理旧占端口进程后单一新服务运行，/api/services 含 badge 字段
+                  result: passed
+              event: build-complete
+          tweak.open:
+            sequence: 1
+            value:
+              event: open-complete
+              requirementsEvidence:
+                ref: docs/openspec/changes/list-card-badge
+          tweak.open.evidence:
+            sequence: 2
+            value:
+              contentHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+              ref: docs/openspec/changes/list-card-badge
+        sequence: 4
+      list-card-badge:6:
+        results:
+          tweak.build.execute:
+            sequence: 3
+            value:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed：既有 8 + 展示断言（badge 三档阈值含 0.8 边界 + 剩餘=cap−reg）
+                  result: passed
+                - name: 浏览器徽章抽查
+                  note: 6/6 卡片徽章文本/颜色与 API badge 一致（已滿 coral/即將滿額 amber/報名中 jade），剩餘
+                    N=cap−reg，控制台无错误；badge_list.png
+                  result: passed
+                - name: app.py 5001 运行
+                  note: 清理旧占端口进程后单一新服务运行，/api/services 含 badge 字段
+                  result: passed
+              event: build-complete
+          tweak.open:
+            sequence: 1
+            value:
+              event: open-complete
+              requirementsEvidence:
+                ref: docs/openspec/changes/list-card-badge
+          tweak.open.evidence:
+            sequence: 2
+            value:
+              contentHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+              ref: docs/openspec/changes/list-card-badge
+          tweak.verify.report.evidence:
+            sequence: 5
+            value:
+              contentHash: 837702cd2f0cbac7a1012b1a518a454ee483c668ff6e5ff82d61cdfda65c3507
+              ref: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+          tweak.verify.run:
+            sequence: 4
+            value:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed（最终复跑）：既有 8 + 展示断言三档阈值含边界
+                  result: passed
+                - name: 浏览器徽章/剩餘抽查
+                  note: 6/6 PASS，控制台无错误；badge_list.png
+                  result: passed
+                - name: delta spec 一致性
+                  note: service-catalog 2 需求 4 场景与实现一致
+                  result: passed
+                - name: 独立审查
+                  note: tweak 预设 review_mode=off，跳过原因记录于报告
+                  result: not-run
+              event: verification-ready
+              verificationReport: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+        sequence: 6
+      list-card-badge:8:
+        results:
+          tweak.archive.confirm:
+            sequence: 7
+            value:
+              choice: local
+              proposal:
+                input:
+                  change: list-card-badge
+                  changeDir: docs/openspec/changes/list-card-badge
+                  workspaceBaseline:
+                    ref: e6590428-6085-4660-a18d-d7b6b9a4088e
+                outputs:
+                  tweak.archive.prepare:
+                    summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+                      specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+                      tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以
+                      main 为 base
+                    targetBranch: tweak/list-card-badge
+          tweak.archive.prepare:
+            sequence: 6
+            value:
+              summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+                specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+                tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以 main 为
+                base
+              targetBranch: tweak/list-card-badge
+          tweak.build.execute:
+            sequence: 3
+            value:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed：既有 8 + 展示断言（badge 三档阈值含 0.8 边界 + 剩餘=cap−reg）
+                  result: passed
+                - name: 浏览器徽章抽查
+                  note: 6/6 卡片徽章文本/颜色与 API badge 一致（已滿 coral/即將滿額 amber/報名中 jade），剩餘
+                    N=cap−reg，控制台无错误；badge_list.png
+                  result: passed
+                - name: app.py 5001 运行
+                  note: 清理旧占端口进程后单一新服务运行，/api/services 含 badge 字段
+                  result: passed
+              event: build-complete
+          tweak.open:
+            sequence: 1
+            value:
+              event: open-complete
+              requirementsEvidence:
+                ref: docs/openspec/changes/list-card-badge
+          tweak.open.evidence:
+            sequence: 2
+            value:
+              contentHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+              ref: docs/openspec/changes/list-card-badge
+          tweak.verify.report.evidence:
+            sequence: 5
+            value:
+              contentHash: 837702cd2f0cbac7a1012b1a518a454ee483c668ff6e5ff82d61cdfda65c3507
+              ref: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+          tweak.verify.run:
+            sequence: 4
+            value:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed（最终复跑）：既有 8 + 展示断言三档阈值含边界
+                  result: passed
+                - name: 浏览器徽章/剩餘抽查
+                  note: 6/6 PASS，控制台无错误；badge_list.png
+                  result: passed
+                - name: delta spec 一致性
+                  note: service-catalog 2 需求 4 场景与实现一致
+                  result: passed
+                - name: 独立审查
+                  note: tweak 预设 review_mode=off，跳过原因记录于报告
+                  result: not-run
+              event: verification-ready
+              verificationReport: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+        sequence: 8
+      list-card-badge:9:
+        results:
+          tweak.archive.confirm:
+            sequence: 7
+            value:
+              choice: local
+              proposal:
+                input:
+                  change: list-card-badge
+                  changeDir: docs/openspec/changes/list-card-badge
+                  workspaceBaseline:
+                    ref: e6590428-6085-4660-a18d-d7b6b9a4088e
+                outputs:
+                  tweak.archive.prepare:
+                    summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+                      specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+                      tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以
+                      main 为 base
+                    targetBranch: tweak/list-card-badge
+          tweak.archive.preflight:
+            sequence: 8
+            value:
+              baseCommit: b6ee035b89336411f08eacfc2babd06c98ac95af
+              deliveryAction: local
+              deliveryPaths:
+                - badge_list.png
+                - badge_list_initial.png
+                - booking/routes.py
+                - static/css/style.css
+                - static/js/main.js
+                - tests/test_api.py
+              targetBranch: tweak/list-card-badge
+              verifiedBranch: tweak/list-card-badge
+          tweak.archive.prepare:
+            sequence: 6
+            value:
+              summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+                specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+                tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以 main 为
+                base
+              targetBranch: tweak/list-card-badge
+          tweak.build.execute:
+            sequence: 3
+            value:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed：既有 8 + 展示断言（badge 三档阈值含 0.8 边界 + 剩餘=cap−reg）
+                  result: passed
+                - name: 浏览器徽章抽查
+                  note: 6/6 卡片徽章文本/颜色与 API badge 一致（已滿 coral/即將滿額 amber/報名中 jade），剩餘
+                    N=cap−reg，控制台无错误；badge_list.png
+                  result: passed
+                - name: app.py 5001 运行
+                  note: 清理旧占端口进程后单一新服务运行，/api/services 含 badge 字段
+                  result: passed
+              event: build-complete
+          tweak.open:
+            sequence: 1
+            value:
+              event: open-complete
+              requirementsEvidence:
+                ref: docs/openspec/changes/list-card-badge
+          tweak.open.evidence:
+            sequence: 2
+            value:
+              contentHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+              ref: docs/openspec/changes/list-card-badge
+          tweak.verify.report.evidence:
+            sequence: 5
+            value:
+              contentHash: 837702cd2f0cbac7a1012b1a518a454ee483c668ff6e5ff82d61cdfda65c3507
+              ref: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+          tweak.verify.run:
+            sequence: 4
+            value:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed（最终复跑）：既有 8 + 展示断言三档阈值含边界
+                  result: passed
+                - name: 浏览器徽章/剩餘抽查
+                  note: 6/6 PASS，控制台无错误；badge_list.png
+                  result: passed
+                - name: delta spec 一致性
+                  note: service-catalog 2 需求 4 场景与实现一致
+                  result: passed
+                - name: 独立审查
+                  note: tweak 预设 review_mode=off，跳过原因记录于报告
+                  result: not-run
+              event: verification-ready
+              verificationReport: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+        sequence: 9
+    waits:
+      - id: list-card-badge:7
+        stepId: tweak.archive.confirm
+        sequence: 7
+        status: resolved
+        proposal:
+          input:
+            change: list-card-badge
+            changeDir: docs/openspec/changes/list-card-badge
+            workspaceBaseline:
+              ref: e6590428-6085-4660-a18d-d7b6b9a4088e
+          outputs:
+            tweak.archive.prepare:
+              summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+                specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+                tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以 main 为
+                base
+              targetBranch: tweak/list-card-badge
+        proposalHash: e615799b048c59bfd25322bf098778969eba7f0e3e4a297a35f11ce9556769cf
+        choices:
+          - local
+          - push
+          - pr
+          - reverify
+          - later
+        results:
+          tweak.archive.prepare:
+            sequence: 6
+            value:
+              summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+                specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+                tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以 main 为
+                base
+              targetBranch: tweak/list-card-badge
+          tweak.build.execute:
+            sequence: 3
+            value:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed：既有 8 + 展示断言（badge 三档阈值含 0.8 边界 + 剩餘=cap−reg）
+                  result: passed
+                - name: 浏览器徽章抽查
+                  note: 6/6 卡片徽章文本/颜色与 API badge 一致（已滿 coral/即將滿額 amber/報名中 jade），剩餘
+                    N=cap−reg，控制台无错误；badge_list.png
+                  result: passed
+                - name: app.py 5001 运行
+                  note: 清理旧占端口进程后单一新服务运行，/api/services 含 badge 字段
+                  result: passed
+              event: build-complete
+          tweak.open:
+            sequence: 1
+            value:
+              event: open-complete
+              requirementsEvidence:
+                ref: docs/openspec/changes/list-card-badge
+          tweak.open.evidence:
+            sequence: 2
+            value:
+              contentHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+              ref: docs/openspec/changes/list-card-badge
+          tweak.verify.report.evidence:
+            sequence: 5
+            value:
+              contentHash: 837702cd2f0cbac7a1012b1a518a454ee483c668ff6e5ff82d61cdfda65c3507
+              ref: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+          tweak.verify.run:
+            sequence: 4
+            value:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed（最终复跑）：既有 8 + 展示断言三档阈值含边界
+                  result: passed
+                - name: 浏览器徽章/剩餘抽查
+                  note: 6/6 PASS，控制台无错误；badge_list.png
+                  result: passed
+                - name: delta spec 一致性
+                  note: service-catalog 2 需求 4 场景与实现一致
+                  result: passed
+                - name: 独立审查
+                  note: tweak 预设 review_mode=off，跳过原因记录于报告
+                  result: not-run
+              event: verification-ready
+              verificationReport: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+        decision:
+          id: classic-archive-e615799b048c59bfd25322bf098778969eba7f0e3e4a297a35f11ce9556769cf-local
+          choice: local
+          proposalHash: e615799b048c59bfd25322bf098778969eba7f0e3e4a297a35f11ce9556769cf
+    evidenceWaits:
+      - id: list-card-badge:2
+        stepId: tweak.open.evidence
+        sequence: 2
+        kind: classic-open-artifacts
+        status: resolved
+        results:
+          tweak.open:
+            sequence: 1
+            value:
+              event: open-complete
+              requirementsEvidence:
+                ref: docs/openspec/changes/list-card-badge
+        receipt:
+          ref: docs/openspec/changes/list-card-badge
+          contentHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+          submissionId: a4ebea7f-6ade-46b3-9231-2dd971dbf63a
+      - id: list-card-badge:5
+        stepId: tweak.verify.report.evidence
+        sequence: 5
+        kind: classic-verification-report
+        status: resolved
+        results:
+          tweak.build.execute:
+            sequence: 3
+            value:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed：既有 8 + 展示断言（badge 三档阈值含 0.8 边界 + 剩餘=cap−reg）
+                  result: passed
+                - name: 浏览器徽章抽查
+                  note: 6/6 卡片徽章文本/颜色与 API badge 一致（已滿 coral/即將滿額 amber/報名中 jade），剩餘
+                    N=cap−reg，控制台无错误；badge_list.png
+                  result: passed
+                - name: app.py 5001 运行
+                  note: 清理旧占端口进程后单一新服务运行，/api/services 含 badge 字段
+                  result: passed
+              event: build-complete
+          tweak.open:
+            sequence: 1
+            value:
+              event: open-complete
+              requirementsEvidence:
+                ref: docs/openspec/changes/list-card-badge
+          tweak.open.evidence:
+            sequence: 2
+            value:
+              contentHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+              ref: docs/openspec/changes/list-card-badge
+          tweak.verify.run:
+            sequence: 4
+            value:
+              checks:
+                - name: pytest (tests/)
+                  note: 9 passed（最终复跑）：既有 8 + 展示断言三档阈值含边界
+                  result: passed
+                - name: 浏览器徽章/剩餘抽查
+                  note: 6/6 PASS，控制台无错误；badge_list.png
+                  result: passed
+                - name: delta spec 一致性
+                  note: service-catalog 2 需求 4 场景与实现一致
+                  result: passed
+                - name: 独立审查
+                  note: tweak 预设 review_mode=off，跳过原因记录于报告
+                  result: not-run
+              event: verification-ready
+              verificationReport: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+        receipt:
+          ref: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+          contentHash: 837702cd2f0cbac7a1012b1a518a454ee483c668ff6e5ff82d61cdfda65c3507
+          submissionId: 7ae1be59-a6da-4744-a806-5c367ccffb46
+    ready: []
+    joins: {}
+    outputs:
+      tweak.archive.confirm:
+        sequence: 7
+        value:
+          choice: local
+          proposal:
+            input:
+              change: list-card-badge
+              changeDir: docs/openspec/changes/list-card-badge
+              workspaceBaseline:
+                ref: e6590428-6085-4660-a18d-d7b6b9a4088e
+            outputs:
+              tweak.archive.prepare:
+                summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+                  specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+                  tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以 main 为
+                  base
+                targetBranch: tweak/list-card-badge
+      tweak.archive.execute:
+        sequence: 9
+        value:
+          archiveDirectory: docs/openspec/changes/archive/2026-12-30-list-card-badge
+      tweak.archive.preflight:
+        sequence: 8
+        value:
+          baseCommit: b6ee035b89336411f08eacfc2babd06c98ac95af
+          deliveryAction: local
+          deliveryPaths:
+            - badge_list.png
+            - badge_list_initial.png
+            - booking/routes.py
+            - static/css/style.css
+            - static/js/main.js
+            - tests/test_api.py
+          targetBranch: tweak/list-card-badge
+          verifiedBranch: tweak/list-card-badge
+      tweak.archive.prepare:
+        sequence: 6
+        value:
+          summary: 归档 list-card-badge：OpenSpec 移入 archive 并同步主
+            specs；单一归档提交含实现(routes/main.js/style.css/tests)+产物+报告+walkthrough；分支
+            tweak/list-card-badge；remote=origin 可用，push 推送该分支，pr 以 main 为 base
+          targetBranch: tweak/list-card-badge
+      tweak.build.execute:
+        sequence: 3
+        value:
+          checks:
+            - name: pytest (tests/)
+              note: 9 passed：既有 8 + 展示断言（badge 三档阈值含 0.8 边界 + 剩餘=cap−reg）
+              result: passed
+            - name: 浏览器徽章抽查
+              note: 6/6 卡片徽章文本/颜色与 API badge 一致（已滿 coral/即將滿額 amber/報名中 jade），剩餘
+                N=cap−reg，控制台无错误；badge_list.png
+              result: passed
+            - name: app.py 5001 运行
+              note: 清理旧占端口进程后单一新服务运行，/api/services 含 badge 字段
+              result: passed
+          event: build-complete
+      tweak.open:
+        sequence: 1
+        value:
+          event: open-complete
+          requirementsEvidence:
+            ref: docs/openspec/changes/list-card-badge
+      tweak.open.evidence:
+        sequence: 2
+        value:
+          contentHash: 9edb481036faa050ff825e8d26527a577f0dd92a8c89eefc807b7490645dd5fe
+          ref: docs/openspec/changes/list-card-badge
+      tweak.verify.report.evidence:
+        sequence: 5
+        value:
+          contentHash: 837702cd2f0cbac7a1012b1a518a454ee483c668ff6e5ff82d61cdfda65c3507
+          ref: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+      tweak.verify.run:
+        sequence: 4
+        value:
+          checks:
+            - name: pytest (tests/)
+              note: 9 passed（最终复跑）：既有 8 + 展示断言三档阈值含边界
+              result: passed
+            - name: 浏览器徽章/剩餘抽查
+              note: 6/6 PASS，控制台无错误；badge_list.png
+              result: passed
+            - name: delta spec 一致性
+              note: service-catalog 2 需求 4 场景与实现一致
+              result: passed
+            - name: 独立审查
+              note: tweak 预设 review_mode=off，跳过原因记录于报告
+              result: not-run
+          event: verification-ready
+          verificationReport: docs/superpowers/reports/2026-12-30-list-card-badge-verify.md
+    children: []
+    lineage: []
+  sourceRevision: 16
+  sourceHash: a1353a2a6963ea57b72661b7c354bdce5459b5b8c956791b57c6aead2a12064f
+direct_override: null
+handoff_context: null
+handoff_hash: null
+classic_profile: null
+classic_migration: null
+check_epoch: 5
